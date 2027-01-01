@@ -11,18 +11,20 @@ DEST = ROOT / "images/karts"
 SIZE = 48
 ORIGIN = (24, 20)
 DIRECTIONS = {"mra": 32, "msusa": 24}
+DRIVERS = ("Mickey", "Minnie", "Donald", "Daisy", "Goofy", "Pete")
+MRA_VEHICLES = ("Car1", "Boat1", "Car2", "Boat2", "Car3", "Boat3", "Car4", "Boat4", "V8")
 
 
 def variants(game):
     if game == "mra":
-        for vehicle in range(9):
-            for driver in range(5):
-                yield f"V{vehicle}_D{driver}", driver, vehicle, 0
+        for vehicle, body in enumerate(MRA_VEHICLES):
+            for driver, character in enumerate(DRIVERS[:5]):
+                yield f"{character}_{body}", driver, vehicle, 0
         for slot in range(1, 4):
-            yield f"Opponent_{slot}", 6, 0, slot
+            yield f"Opponent{slot}_Car1", 6, 0, slot
     else:
-        for driver in range(6):
-            yield f"D{driver}", driver, 0, 0
+        for driver, character in enumerate(DRIVERS):
+            yield f"{character}_Car", driver, 0, 0
 
 
 def palettes(game, driver, slot):

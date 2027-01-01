@@ -7,7 +7,7 @@
   "columns": 8,
   "gif_size": 144,
   "sheets": {
-    "D0": {
+    "Mickey_Car": {
       "driver": 0,
       "vehicle_id": 0,
       "mode": 0,
@@ -116,11 +116,11 @@
         }
       ],
       "sha256": {
-        "D0.png": "3636b19ea514692d1252e22c0bd8838a5e072dddc8b3629c462fb8a22ad413de",
-        "D0.gif": "dd10c8df13b06b246f9adaf27536621824528efb6c81ddbd01329a31e7c25f11"
+        "Mickey_Car.png": "3636b19ea514692d1252e22c0bd8838a5e072dddc8b3629c462fb8a22ad413de",
+        "Mickey_Car.gif": "dd10c8df13b06b246f9adaf27536621824528efb6c81ddbd01329a31e7c25f11"
       }
     },
-    "D1": {
+    "Minnie_Car": {
       "driver": 1,
       "vehicle_id": 0,
       "mode": 0,
@@ -229,11 +229,11 @@
         }
       ],
       "sha256": {
-        "D1.png": "1f81fcde03e9e25939564860d07491335efbd2c85f0f717ef151095aeb290982",
-        "D1.gif": "d20365a62b646acfeab5ad0b7a2fe38329c7a6d7144cd83a8df8bda23a144e65"
+        "Minnie_Car.png": "1f81fcde03e9e25939564860d07491335efbd2c85f0f717ef151095aeb290982",
+        "Minnie_Car.gif": "d20365a62b646acfeab5ad0b7a2fe38329c7a6d7144cd83a8df8bda23a144e65"
       }
     },
-    "D2": {
+    "Donald_Car": {
       "driver": 2,
       "vehicle_id": 0,
       "mode": 0,
@@ -366,11 +366,11 @@
         }
       ],
       "sha256": {
-        "D2.png": "1a245c9db4ed732d72d009e70fb155f23f507b8a13a4cefcc27b71e22fefd104",
-        "D2.gif": "347fd52d13996904617d4ea89dd37df17516c907108c19b296dac1905aff58ff"
+        "Donald_Car.png": "1a245c9db4ed732d72d009e70fb155f23f507b8a13a4cefcc27b71e22fefd104",
+        "Donald_Car.gif": "347fd52d13996904617d4ea89dd37df17516c907108c19b296dac1905aff58ff"
       }
     },
-    "D3": {
+    "Daisy_Car": {
       "driver": 3,
       "vehicle_id": 0,
       "mode": 0,
@@ -500,11 +500,11 @@
         }
       ],
       "sha256": {
-        "D3.png": "ae6068c809deada065b107d4307299580c8e208739bc8ad907fcb6ca3c17150b",
-        "D3.gif": "8e917981fb2be3a07effbdf827cfa98636ac6d25f27180a637ef6a9eab6cf06c"
+        "Daisy_Car.png": "ae6068c809deada065b107d4307299580c8e208739bc8ad907fcb6ca3c17150b",
+        "Daisy_Car.gif": "8e917981fb2be3a07effbdf827cfa98636ac6d25f27180a637ef6a9eab6cf06c"
       }
     },
-    "D4": {
+    "Goofy_Car": {
       "driver": 4,
       "vehicle_id": 0,
       "mode": 0,
@@ -613,11 +613,11 @@
         }
       ],
       "sha256": {
-        "D4.png": "dd17deb175db5b8840c0e55fbbc439bcc194a2f0f4480707b20f2055a6007719",
-        "D4.gif": "a8fb62d108a63402501f7cde0379b8d2d05a40c51dfb81e84ab11f76182bc8cb"
+        "Goofy_Car.png": "dd17deb175db5b8840c0e55fbbc439bcc194a2f0f4480707b20f2055a6007719",
+        "Goofy_Car.gif": "a8fb62d108a63402501f7cde0379b8d2d05a40c51dfb81e84ab11f76182bc8cb"
       }
     },
-    "D5": {
+    "Pete_Car": {
       "driver": 5,
       "vehicle_id": 0,
       "mode": 0,
@@ -726,8 +726,8 @@
         }
       ],
       "sha256": {
-        "D5.png": "08dd8458bfb4c9831c2f1e68247368013b0ff53a2620a797f8b2bfe9eb6b9e71",
-        "D5.gif": "07efde2cdf06a28b6d739720339f0373de2715850b3bab04858b6c29dab6896f"
+        "Pete_Car.png": "08dd8458bfb4c9831c2f1e68247368013b0ff53a2620a797f8b2bfe9eb6b9e71",
+        "Pete_Car.gif": "07efde2cdf06a28b6d739720339f0373de2715850b3bab04858b6c29dab6896f"
       }
     }
   }

@@ -160,17 +160,15 @@ def sprites():
 def karts(game):
     folder = IMG/"karts"/game
     data = json.loads((folder/"manifest.json").read_text())
-    names = ("Mickey", "Minnie", "Donald", "Daisy", "Goofy", "Pete")
     cells = []
     for stem, entry in data["sheets"].items():
+        character, vehicle = stem.split("_")
         if entry["slot"]:
             label = f'Opponent {entry["slot"]}'
         else:
-            label = names[entry["driver"]]
+            label = character
             if game == "MRA":
-                kind = ("Car", "Boat")[entry["mode"]]
-                number = entry["vehicle_id"] + 1
-                label += f" · {kind} {number}" if number <= 4 else " · V8"
+                label += " · " + (vehicle if vehicle == "V8" else f"{vehicle[:-1]} {vehicle[-1]}")
         sheet = folder/(stem+".png")
         dst = THUMBS/(game+"_karts")/sheet.name
         dst.parent.mkdir(parents=True, exist_ok=True)
