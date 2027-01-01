@@ -4986,9 +4986,9 @@
   },
   {
     "index": 24,
-    "name": "Pluto Run Front",
-    "file": "24_Pluto_Run_Front.png",
-    "identification": "Pluto running toward the camera",
+    "name": "Pluto Walk Front",
+    "file": "24_Pluto_Walk_Front.png",
+    "identification": "Pluto walking toward the camera",
     "cell_width": 37,
     "cell_height": 70,
     "anchor": [
@@ -5145,14 +5145,14 @@
       }
     ],
     "palette_0_1": "0x1e7c00",
-    "gif": "24_Pluto_Run_Front.gif",
+    "gif": "24_Pluto_Walk_Front.gif",
     "sha256": "6f95e28ce8d23389f3574c77480c87fba7601e0886a1c765393e355d6af6edd5"
   },
   {
     "index": 25,
-    "name": "Pluto Run Back",
-    "file": "25_Pluto_Run_Back.png",
-    "identification": "Pluto running away",
+    "name": "Pluto Walk Back",
+    "file": "25_Pluto_Walk_Back.png",
+    "identification": "Pluto walking away",
     "cell_width": 43,
     "cell_height": 67,
     "anchor": [
@@ -5309,14 +5309,14 @@
       }
     ],
     "palette_0_1": "0x1e7c00",
-    "gif": "25_Pluto_Run_Back.gif",
+    "gif": "25_Pluto_Walk_Back.gif",
     "sha256": "9bd4505785881818f5ef1fbc175dc2907c99f3d4b8872da1b1531765ebf88ba2"
   },
   {
     "index": 26,
-    "name": "Pluto Rear View",
-    "file": "26_Pluto_Rear_View.png",
-    "identification": "Pluto rear view",
+    "name": "Pluto Dig Back",
+    "file": "26_Pluto_Dig_Back.png",
+    "identification": "Pluto digging, back view",
     "cell_width": 25,
     "cell_height": 51,
     "anchor": [
@@ -5473,14 +5473,14 @@
       }
     ],
     "palette_0_1": "0x1e7c00",
-    "gif": "26_Pluto_Rear_View.gif",
+    "gif": "26_Pluto_Dig_Back.gif",
     "sha256": "a4ca9527bd993a8e03590b2c8b1d207f120d394b755d684be731091b447e90e1"
   },
   {
     "index": 27,
-    "name": "Pluto Run Side",
-    "file": "27_Pluto_Run_Side.png",
-    "identification": "Pluto running sideways",
+    "name": "Pluto Walk Side",
+    "file": "27_Pluto_Walk_Side.png",
+    "identification": "Pluto walking sideways",
     "cell_width": 59,
     "cell_height": 57,
     "anchor": [
@@ -5637,14 +5637,14 @@
       }
     ],
     "palette_0_1": "0x1e7c00",
-    "gif": "27_Pluto_Run_Side.gif",
+    "gif": "27_Pluto_Walk_Side.gif",
     "sha256": "8150e88713bd3ed8a089f5d9b4d7512dd1bb40585248caa053981cf559462ae2"
   },
   {
     "index": 28,
-    "name": "Pluto Head Down Front",
-    "file": "28_Pluto_Head_Down_Front.png",
-    "identification": "Pluto head down, front view",
+    "name": "Pluto Sniff Front",
+    "file": "28_Pluto_Sniff_Front.png",
+    "identification": "Pluto sniffing, front view",
     "cell_width": 38,
     "cell_height": 78,
     "anchor": [
@@ -5801,14 +5801,14 @@
       }
     ],
     "palette_0_1": "0x1e7c00",
-    "gif": "28_Pluto_Head_Down_Front.gif",
+    "gif": "28_Pluto_Sniff_Front.gif",
     "sha256": "4b44af3b14918e1b226376a38282b6dd8a1c0cc15753b35eaa02a83c5326c8f0"
   },
   {
     "index": 29,
-    "name": "Pluto Head Down Side",
-    "file": "29_Pluto_Head_Down_Side.png",
-    "identification": "Pluto head down, side view",
+    "name": "Pluto Sniff Side",
+    "file": "29_Pluto_Sniff_Side.png",
+    "identification": "Pluto sniffing, side view",
     "cell_width": 61,
     "cell_height": 66,
     "anchor": [
@@ -5965,14 +5965,14 @@
       }
     ],
     "palette_0_1": "0x1e7c00",
-    "gif": "29_Pluto_Head_Down_Side.gif",
+    "gif": "29_Pluto_Sniff_Side.gif",
     "sha256": "4b9c75503beed1cbb7d0335e3fc9c52e901bcaa68ac72c68baf723b832d7e41e"
   },
   {
     "index": 30,
-    "name": "Pluto Tail Wag",
-    "file": "30_Pluto_Tail_Wag.png",
-    "identification": "Pluto wagging his tail",
+    "name": "Pluto Scratch",
+    "file": "30_Pluto_Scratch.png",
+    "identification": "Pluto scratching",
     "cell_width": 44,
     "cell_height": 49,
     "anchor": [
@@ -6117,14 +6117,14 @@
       }
     ],
     "palette_0_1": "0x1e7c00",
-    "gif": "30_Pluto_Tail_Wag.gif",
+    "gif": "30_Pluto_Scratch.gif",
     "sha256": "506c7c6c341da9299fe953070e86115756ada7effba04ef8fb805afce9976952"
   },
   {
     "index": 31,
-    "name": "Pluto Poses",
-    "file": "31_Pluto_Poses.png",
-    "identification": "Pluto standing poses",
+    "name": "Pluto Stills",
+    "file": "31_Pluto_Stills.png",
+    "identification": "Six separate single-frame images of Pluto in front, side and back views",
     "cell_width": 42,
     "cell_height": 59,
     "anchor": [
