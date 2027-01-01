@@ -5642,9 +5642,9 @@
   },
   {
     "index": 28,
-    "name": "Pluto Sniff Front",
-    "file": "28_Pluto_Sniff_Front.png",
-    "identification": "Pluto sniffing, front view",
+    "name": "Pluto Dig Front",
+    "file": "28_Pluto_Dig_Front.png",
+    "identification": "Pluto digging, front view",
     "cell_width": 38,
     "cell_height": 78,
     "anchor": [
@@ -5801,14 +5801,14 @@
       }
     ],
     "palette_0_1": "0x1e7c00",
-    "gif": "28_Pluto_Sniff_Front.gif",
+    "gif": "28_Pluto_Dig_Front.gif",
     "sha256": "4b44af3b14918e1b226376a38282b6dd8a1c0cc15753b35eaa02a83c5326c8f0"
   },
   {
     "index": 29,
-    "name": "Pluto Sniff Side",
-    "file": "29_Pluto_Sniff_Side.png",
-    "identification": "Pluto sniffing, side view",
+    "name": "Pluto Dig Side",
+    "file": "29_Pluto_Dig_Side.png",
+    "identification": "Pluto digging, side view",
     "cell_width": 61,
     "cell_height": 66,
     "anchor": [
@@ -5965,7 +5965,7 @@
       }
     ],
     "palette_0_1": "0x1e7c00",
-    "gif": "29_Pluto_Sniff_Side.gif",
+    "gif": "29_Pluto_Dig_Side.gif",
     "sha256": "4b9c75503beed1cbb7d0335e3fc9c52e901bcaa68ac72c68baf723b832d7e41e"
   },
   {
