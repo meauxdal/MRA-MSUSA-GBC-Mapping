@@ -6319,7 +6319,7 @@
         "Goofy_Boat4.gif": "28ddb9bd4c2b74802e72f587ec34863d1eec5f7e699a1f725e793f3f931291e2"
       }
     },
-    "Mickey_V8": {
+    "Mickey_Hovercar": {
       "driver": 0,
       "vehicle_id": 4,
       "mode": 0,
@@ -6460,11 +6460,11 @@
         }
       ],
       "sha256": {
-        "Mickey_V8.png": "b1fd2da4098bf7ccd341ab4fa542fe5bebf8598434bd8ef3bb529d5787c43828",
-        "Mickey_V8.gif": "8d334af9f47f411d1b84175872fa0636e60f787c2eada853c0a82474ebf0186a"
+        "Mickey_Hovercar.png": "b1fd2da4098bf7ccd341ab4fa542fe5bebf8598434bd8ef3bb529d5787c43828",
+        "Mickey_Hovercar.gif": "8d334af9f47f411d1b84175872fa0636e60f787c2eada853c0a82474ebf0186a"
       }
     },
-    "Minnie_V8": {
+    "Minnie_Hovercar": {
       "driver": 1,
       "vehicle_id": 4,
       "mode": 0,
@@ -6605,11 +6605,11 @@
         }
       ],
       "sha256": {
-        "Minnie_V8.png": "c345c3039fe0ae1b9771141d303f1924f71c56f96da8a729be08d56126af8d68",
-        "Minnie_V8.gif": "399a643232939f03fecaba20902293041dc274378d861c08be315775d4672ba7"
+        "Minnie_Hovercar.png": "c345c3039fe0ae1b9771141d303f1924f71c56f96da8a729be08d56126af8d68",
+        "Minnie_Hovercar.gif": "399a643232939f03fecaba20902293041dc274378d861c08be315775d4672ba7"
       }
     },
-    "Donald_V8": {
+    "Donald_Hovercar": {
       "driver": 2,
       "vehicle_id": 4,
       "mode": 0,
@@ -6782,11 +6782,11 @@
         }
       ],
       "sha256": {
-        "Donald_V8.png": "46d243988ec365a4e056e8cad913d60c6ba26a03577b4aa639475e94f9beb493",
-        "Donald_V8.gif": "30943648679c8076befd55673f9228ce8b2167292dc79524a48825fc4e5fce3a"
+        "Donald_Hovercar.png": "46d243988ec365a4e056e8cad913d60c6ba26a03577b4aa639475e94f9beb493",
+        "Donald_Hovercar.gif": "30943648679c8076befd55673f9228ce8b2167292dc79524a48825fc4e5fce3a"
       }
     },
-    "Daisy_V8": {
+    "Daisy_Hovercar": {
       "driver": 3,
       "vehicle_id": 4,
       "mode": 0,
@@ -6959,11 +6959,11 @@
         }
       ],
       "sha256": {
-        "Daisy_V8.png": "f8d52f451b4a660dda5ef2334167b25a93b14e4ffaf63d1a78f1d18f1df87162",
-        "Daisy_V8.gif": "3e4d1a4d53ea9a1fc7538c38d2a502a92fa98e24170d100b4b3a7d2a32524fd8"
+        "Daisy_Hovercar.png": "f8d52f451b4a660dda5ef2334167b25a93b14e4ffaf63d1a78f1d18f1df87162",
+        "Daisy_Hovercar.gif": "3e4d1a4d53ea9a1fc7538c38d2a502a92fa98e24170d100b4b3a7d2a32524fd8"
       }
     },
-    "Goofy_V8": {
+    "Goofy_Hovercar": {
       "driver": 4,
       "vehicle_id": 4,
       "mode": 0,
@@ -7104,11 +7104,11 @@
         }
       ],
       "sha256": {
-        "Goofy_V8.png": "b9e7fbdf32a647c10663028ee9484d0a3c9af4ad93512b00391c8960711576dd",
-        "Goofy_V8.gif": "e48b5d5ba1f7cae657012bddbc0e69738e7fcc61e36f7e17a364591443071c19"
+        "Goofy_Hovercar.png": "b9e7fbdf32a647c10663028ee9484d0a3c9af4ad93512b00391c8960711576dd",
+        "Goofy_Hovercar.gif": "e48b5d5ba1f7cae657012bddbc0e69738e7fcc61e36f7e17a364591443071c19"
       }
     },
-    "Opponent1_Car1": {
+    "Goon1_Car1": {
       "driver": 6,
       "vehicle_id": 0,
       "mode": 0,
@@ -7249,11 +7249,11 @@
         }
       ],
       "sha256": {
-        "Opponent1_Car1.png": "34a3792fda1ea89c71b33fd6d85a7218c51e1fe6c6042449bbc02961a6eba8b0",
-        "Opponent1_Car1.gif": "61d399e11822b772f7e324046791b8ad60d63d50024990a3a0ba42d0b80b5dde"
+        "Goon1_Car1.png": "34a3792fda1ea89c71b33fd6d85a7218c51e1fe6c6042449bbc02961a6eba8b0",
+        "Goon1_Car1.gif": "61d399e11822b772f7e324046791b8ad60d63d50024990a3a0ba42d0b80b5dde"
       }
     },
-    "Opponent2_Car1": {
+    "Goon2_Car1": {
       "driver": 6,
       "vehicle_id": 0,
       "mode": 0,
@@ -7394,11 +7394,11 @@
         }
       ],
       "sha256": {
-        "Opponent2_Car1.png": "26a33f3acb20670110bab497cf79d78f9e5ec3264b30d7ceb27ef755c7753e3e",
-        "Opponent2_Car1.gif": "25177e14829b10e7124eedba51d3e179ea75c8aa648e8ee15e4594060e6c4a99"
+        "Goon2_Car1.png": "26a33f3acb20670110bab497cf79d78f9e5ec3264b30d7ceb27ef755c7753e3e",
+        "Goon2_Car1.gif": "25177e14829b10e7124eedba51d3e179ea75c8aa648e8ee15e4594060e6c4a99"
       }
     },
-    "Opponent3_Car1": {
+    "Goon3_Car1": {
       "driver": 6,
       "vehicle_id": 0,
       "mode": 0,
@@ -7539,8 +7539,8 @@
         }
       ],
       "sha256": {
-        "Opponent3_Car1.png": "1089c2b59bc866875f97a5511882ba4a9868e7fec988b4b8c4c8aa263b6ff639",
-        "Opponent3_Car1.gif": "d8000f0e3d156709e3a56acc6b5171ce2ec1f6bd14c684f4904e6d7966512648"
+        "Goon3_Car1.png": "1089c2b59bc866875f97a5511882ba4a9868e7fec988b4b8c4c8aa263b6ff639",
+        "Goon3_Car1.gif": "d8000f0e3d156709e3a56acc6b5171ce2ec1f6bd14c684f4904e6d7966512648"
       }
     }
   }

@@ -192,11 +192,11 @@ def karts(game):
     for stem, entry in data["sheets"].items():
         character, vehicle = stem.split("_")
         if entry["slot"]:
-            label = f'Opponent {entry["slot"]}'
+            label = f'Goon {entry["slot"]}'
         else:
             label = character
             if game == "MRA":
-                label += " · " + (vehicle if vehicle == "V8" else f"{vehicle[:-1]} {vehicle[-1]}")
+                label += " · " + (vehicle if not vehicle[-1].isdigit() else f"{vehicle[:-1]} {vehicle[-1]}")
         sheet = folder/(stem+".png")
         size = data["cell"]
         count = len(entry["records"])

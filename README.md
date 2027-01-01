@@ -211,7 +211,7 @@ The English game calls Magica De Spell's Caravan (manual, p. 8) **Magica De Spel
 
 ### Racing cars and boats
 
-Each transparent PNG shows 32 headings in game order. The GIF turns the vehicle through those headings at 3× size. The first four car and boat pairs use the manual’s car numbering. V8 is the extra body at table index 8, shared by both modes. The gallery pairs each body with all five drivers and shows the three opponent colours from the sample race. Some combinations were assembled outside normal play.
+Each transparent PNG shows 32 headings in game order. The GIF turns the vehicle through those headings at 3× size. The first four car and boat pairs use the manual’s car numbering. Hovercar is the extra body at table index 8, shared by both modes. The gallery pairs each body with all five drivers and shows the three Goon colours from the sample race. Some combinations were assembled outside normal play.
 
 <!-- table:mra-karts -->
 <table>
@@ -272,16 +272,16 @@ Each transparent PNG shows 32 headings in game order. The GIF turns the vehicle 
 <td align="center" valign="top"><a href="images/karts/MRA/Goofy_Boat4.png"><img src="images/thumbs/MRA_karts/Goofy_Boat4.gif" width="96" height="96" alt="Goofy · Boat 4"></a><br>Goofy · Boat 4<br><sub><a href="images/karts/MRA/Goofy_Boat4.png">PNG</a> · <a href="images/karts/MRA/Goofy_Boat4.gif">GIF</a></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top"><a href="images/karts/MRA/Mickey_V8.png"><img src="images/thumbs/MRA_karts/Mickey_V8.gif" width="96" height="96" alt="Mickey · V8"></a><br>Mickey · V8<br><sub><a href="images/karts/MRA/Mickey_V8.png">PNG</a> · <a href="images/karts/MRA/Mickey_V8.gif">GIF</a></sub></td>
-<td align="center" valign="top"><a href="images/karts/MRA/Minnie_V8.png"><img src="images/thumbs/MRA_karts/Minnie_V8.gif" width="96" height="96" alt="Minnie · V8"></a><br>Minnie · V8<br><sub><a href="images/karts/MRA/Minnie_V8.png">PNG</a> · <a href="images/karts/MRA/Minnie_V8.gif">GIF</a></sub></td>
-<td align="center" valign="top"><a href="images/karts/MRA/Donald_V8.png"><img src="images/thumbs/MRA_karts/Donald_V8.gif" width="96" height="96" alt="Donald · V8"></a><br>Donald · V8<br><sub><a href="images/karts/MRA/Donald_V8.png">PNG</a> · <a href="images/karts/MRA/Donald_V8.gif">GIF</a></sub></td>
-<td align="center" valign="top"><a href="images/karts/MRA/Daisy_V8.png"><img src="images/thumbs/MRA_karts/Daisy_V8.gif" width="96" height="96" alt="Daisy · V8"></a><br>Daisy · V8<br><sub><a href="images/karts/MRA/Daisy_V8.png">PNG</a> · <a href="images/karts/MRA/Daisy_V8.gif">GIF</a></sub></td>
-<td align="center" valign="top"><a href="images/karts/MRA/Goofy_V8.png"><img src="images/thumbs/MRA_karts/Goofy_V8.gif" width="96" height="96" alt="Goofy · V8"></a><br>Goofy · V8<br><sub><a href="images/karts/MRA/Goofy_V8.png">PNG</a> · <a href="images/karts/MRA/Goofy_V8.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/Mickey_Hovercar.png"><img src="images/thumbs/MRA_karts/Mickey_Hovercar.gif" width="96" height="96" alt="Mickey · Hovercar"></a><br>Mickey · Hovercar<br><sub><a href="images/karts/MRA/Mickey_Hovercar.png">PNG</a> · <a href="images/karts/MRA/Mickey_Hovercar.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/Minnie_Hovercar.png"><img src="images/thumbs/MRA_karts/Minnie_Hovercar.gif" width="96" height="96" alt="Minnie · Hovercar"></a><br>Minnie · Hovercar<br><sub><a href="images/karts/MRA/Minnie_Hovercar.png">PNG</a> · <a href="images/karts/MRA/Minnie_Hovercar.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/Donald_Hovercar.png"><img src="images/thumbs/MRA_karts/Donald_Hovercar.gif" width="96" height="96" alt="Donald · Hovercar"></a><br>Donald · Hovercar<br><sub><a href="images/karts/MRA/Donald_Hovercar.png">PNG</a> · <a href="images/karts/MRA/Donald_Hovercar.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/Daisy_Hovercar.png"><img src="images/thumbs/MRA_karts/Daisy_Hovercar.gif" width="96" height="96" alt="Daisy · Hovercar"></a><br>Daisy · Hovercar<br><sub><a href="images/karts/MRA/Daisy_Hovercar.png">PNG</a> · <a href="images/karts/MRA/Daisy_Hovercar.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/Goofy_Hovercar.png"><img src="images/thumbs/MRA_karts/Goofy_Hovercar.gif" width="96" height="96" alt="Goofy · Hovercar"></a><br>Goofy · Hovercar<br><sub><a href="images/karts/MRA/Goofy_Hovercar.png">PNG</a> · <a href="images/karts/MRA/Goofy_Hovercar.gif">GIF</a></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top"><a href="images/karts/MRA/Opponent1_Car1.png"><img src="images/thumbs/MRA_karts/Opponent1_Car1.gif" width="96" height="96" alt="Opponent 1"></a><br>Opponent 1<br><sub><a href="images/karts/MRA/Opponent1_Car1.png">PNG</a> · <a href="images/karts/MRA/Opponent1_Car1.gif">GIF</a></sub></td>
-<td align="center" valign="top"><a href="images/karts/MRA/Opponent2_Car1.png"><img src="images/thumbs/MRA_karts/Opponent2_Car1.gif" width="96" height="96" alt="Opponent 2"></a><br>Opponent 2<br><sub><a href="images/karts/MRA/Opponent2_Car1.png">PNG</a> · <a href="images/karts/MRA/Opponent2_Car1.gif">GIF</a></sub></td>
-<td align="center" valign="top"><a href="images/karts/MRA/Opponent3_Car1.png"><img src="images/thumbs/MRA_karts/Opponent3_Car1.gif" width="96" height="96" alt="Opponent 3"></a><br>Opponent 3<br><sub><a href="images/karts/MRA/Opponent3_Car1.png">PNG</a> · <a href="images/karts/MRA/Opponent3_Car1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/Goon1_Car1.png"><img src="images/thumbs/MRA_karts/Goon1_Car1.gif" width="96" height="96" alt="Goon 1"></a><br>Goon 1<br><sub><a href="images/karts/MRA/Goon1_Car1.png">PNG</a> · <a href="images/karts/MRA/Goon1_Car1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/Goon2_Car1.png"><img src="images/thumbs/MRA_karts/Goon2_Car1.gif" width="96" height="96" alt="Goon 2"></a><br>Goon 2<br><sub><a href="images/karts/MRA/Goon2_Car1.png">PNG</a> · <a href="images/karts/MRA/Goon2_Car1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/Goon3_Car1.png"><img src="images/thumbs/MRA_karts/Goon3_Car1.gif" width="96" height="96" alt="Goon 3"></a><br>Goon 3<br><sub><a href="images/karts/MRA/Goon3_Car1.png">PNG</a> · <a href="images/karts/MRA/Goon3_Car1.gif">GIF</a></sub></td>
 </tr>
 </table>
 <!-- /table -->

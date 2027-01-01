@@ -12,7 +12,7 @@ SIZE = 48
 ORIGIN = (24, 20)
 DIRECTIONS = {"mra": 32, "msusa": 24}
 DRIVERS = ("Mickey", "Minnie", "Donald", "Daisy", "Goofy", "Pete")
-MRA_VEHICLES = ("Car1", "Boat1", "Car2", "Boat2", "Car3", "Boat3", "Car4", "Boat4", "V8")
+MRA_VEHICLES = ("Car1", "Boat1", "Car2", "Boat2", "Car3", "Boat3", "Car4", "Boat4", "Hovercar")
 
 
 def variants(game):
@@ -21,7 +21,7 @@ def variants(game):
             for driver, character in enumerate(DRIVERS[:5]):
                 yield f"{character}_{body}", driver, vehicle, 0
         for slot in range(1, 4):
-            yield f"Opponent{slot}_Car1", 6, 0, slot
+            yield f"Goon{slot}_Car1", 6, 0, slot
     else:
         for driver, character in enumerate(DRIVERS):
             yield f"{character}_Car", driver, 0, 0
