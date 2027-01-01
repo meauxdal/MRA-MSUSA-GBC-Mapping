@@ -1,7 +1,7 @@
-"""Export full-screen backgrounds: MRA world maps, MSUSA course cards and US map.
+"""Export MRA world maps, MSUSA course cards, US map and Battle printer pictures.
 
 Everything is decoded from the user's ROMs; see docs/FORMAT.md for addresses.
-The game copies 256 raw tiles per VRAM bank (00:1f82 in MRA, 00:1baa in
+For backgrounds the game copies 256 raw tiles per VRAM bank (00:1f82 in MRA, 00:1baa in
 MSUSA) into WRAM, then to VRAM 0x8800-0x97ff with signed tile addressing, so
 tile id n sits at byte n*16 of each copied block.
 """
@@ -202,8 +202,28 @@ def us_map(rom, progress):
 
 US_MAPS=[(0, "Start"), (19, "Complete")]  # (ce5e, label)
 
+def battle_pictures(rom):
+    """FE:4CEF streams 360 consecutive tiles per picture, inverting both planes."""
+    shades=[(v, v, v) for v in (0, 107, 165, 239)]
+    # Address tiles 256..359 through the renderer's second graphics block.
+    pairs=bytes(b for i in range(360) for b in (i & 255, (i >> 8) << 3))
+    for number, index in enumerate(range(52, 56), 1):
+        record=offset(0xff, 0x490c)+12*index
+        bank=rom[record+2]
+        address=le16(rom, record)
+        if rom[record+4:record+6] != bytes([20, 18]):
+            raise ValueError(f"Unexpected Battle {number} dimensions")
+        raw=copy_tiles(rom, bank, address, 360)
+        image=render_tiles(20, 18, pairs, [raw[:4096], raw[4096:]], shades)
+        entry=dict(index=index, name=f"Battle {number}", file=f"Battle_{number}.png",
+                   loader="fe:4cef", width=20, height=18,
+                   graphics=f"0x{offset(bank, address):06x}")
+        yield entry, image
+
 def save(parts, rom, dest, entry):
-    image=parts.render(rom)
+    return save_image(parts.render(rom), dest, entry)
+
+def save_image(image, dest, entry):
     dest.mkdir(parents=True, exist_ok=True)
     image.save(dest/entry["file"])
     entry["sha256"]=hashlib.sha256((dest/entry["file"]).read_bytes()).hexdigest()
@@ -220,6 +240,9 @@ def main():
     groups["MRA_worlds"]=[save(parts, rom, args.output/"MRA_worlds", e)
                           for e, parts in mra_worlds(rom)]
     rom=read_rom("msusa", args.rom_dir)
+    groups["MSUSA_printer"]=[
+        save_image(image, args.output/"MSUSA_printer", e)
+        for e, image in battle_pictures(rom)]
     groups["MSUSA_cards"]=[save(parts, rom, args.output/"MSUSA_cards", e)
                            for e, parts in msusa_cards(rom)]
     groups["MSUSA_cards/alt_language"]=[

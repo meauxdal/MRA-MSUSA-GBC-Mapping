@@ -205,6 +205,7 @@ TABLES = {
     "msusa-karts": lambda: karts("MSUSA"),
     "msusa-courses": lambda: courses("MSUSA"),
     "msusa-arenas": arenas,
+    "msusa-printer": lambda: screens("MSUSA_printer"),
     "msusa-us-map": lambda: screens("MSUSA_us_map"),
     "msusa-cards": lambda: screens("MSUSA_cards"),
     "msusa-cutscenes": lambda: screens("MSUSA_cutscenes"),

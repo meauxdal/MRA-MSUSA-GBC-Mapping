@@ -474,6 +474,21 @@ Slot 23 renders with scrambled graphics. The [desert reconstruction](images/reco
 </table>
 <!-- /table -->
 
+### Game Boy Printer pictures
+
+These four pictures show the battle arenas. The numbers are part of the original artwork. Their order may differ from the map slots above.
+
+<!-- table:msusa-printer -->
+<table>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/Battle_1.png"><img src="images/thumbs/MSUSA_printer/Battle_1.png" width="160" height="144" alt="Battle 1"></a><br>Battle 1<br><sub><a href="images/screens/MSUSA_printer/Battle_1.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/Battle_2.png"><img src="images/thumbs/MSUSA_printer/Battle_2.png" width="160" height="144" alt="Battle 2"></a><br>Battle 2<br><sub><a href="images/screens/MSUSA_printer/Battle_2.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/Battle_3.png"><img src="images/thumbs/MSUSA_printer/Battle_3.png" width="160" height="144" alt="Battle 3"></a><br>Battle 3<br><sub><a href="images/screens/MSUSA_printer/Battle_3.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/Battle_4.png"><img src="images/thumbs/MSUSA_printer/Battle_4.png" width="160" height="144" alt="Battle 4"></a><br>Battle 4<br><sub><a href="images/screens/MSUSA_printer/Battle_4.png">PNG</a></sub></td>
+</tr>
+</table>
+<!-- /table -->
+
 ### US map
 
 Course select map (initial and final variants).

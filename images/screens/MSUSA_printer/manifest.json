@@ -1,0 +1,42 @@
+[
+  {
+    "index": 52,
+    "name": "Battle 1",
+    "file": "Battle_1.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3cc810",
+    "sha256": "fd2ae671a91d6c74286a71f15361e9a6c282c25c8bb0c9935a1ebf078ee2da72"
+  },
+  {
+    "index": 53,
+    "name": "Battle 2",
+    "file": "Battle_2.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3cde90",
+    "sha256": "928202210c0337cdf9280dd1e07605c79101557e1ef3b3deb3bc7561b0a15ef6"
+  },
+  {
+    "index": 54,
+    "name": "Battle 3",
+    "file": "Battle_3.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3cf510",
+    "sha256": "5223f48bad844e479e5ffe01c14d82600acfcf07566a96f4d8971870798c5a1b"
+  },
+  {
+    "index": 55,
+    "name": "Battle 4",
+    "file": "Battle_4.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3d0b90",
+    "sha256": "7bb17644a1fb2a1e33a74496d7a9dde1866788def754a9988224169a96721fb9"
+  }
+]

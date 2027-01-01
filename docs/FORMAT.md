@@ -179,6 +179,12 @@ The raw planes contain plain placeholder squares where the state markers go. For
 
 State 0 always counts as reached, so the exports show progress 0 (only Los Angeles reached) and 19 (every state reached).
 
+## MSUSA Game Boy Printer pictures
+
+Battle 1–4 use picture IDs 52–55 (decimal). The printer routine at `fe:4cef` indexes 12-byte records at `ff:490c`. Each starts with a little-endian address and a bank number. The four pictures begin at ROM offsets `3cc810`, `3cde90`, `3cf510` and `3d0b90`. Battle 3 crosses a bank boundary.
+
+Each picture is 20×18 consecutive 8×8 tiles in row order, including the label and copyright line. The routine complements all 5,760 bytes before printing. `tools/export_screens.py` renders the original two-bit values from dark to light using grayscale levels 0, 107, 165 and 239 to match the reference preview. The PNGs in `images/screens/MSUSA_printer/` retain all 160×144 pixels. The printer table does not establish which map slot belongs to each picture.
+
 ## MRA character sprites
 
 The overworld characters are hardware sprites in 8x16 mode. Their frames are stored uncompressed in banks `6c`-`7f`, as animation tables in one layout (`tools/export_sprites.py` documents it in full):
