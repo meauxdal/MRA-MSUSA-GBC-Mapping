@@ -257,7 +257,7 @@
     ],
     "palette_0_1": "0x1e7a80",
     "gif": "01_Mickey_Walk_Front.gif",
-    "sha256": "7e328ef45f4188d114c2f9be1cce0bbc3916f30a09e0c6454dc3f6e228ae2101"
+    "sha256": "9a1978b244c341c63ee00cc7a7935dd2b89a029be86507db2c9ea2782977eb5f"
   },
   {
     "index": 2,
@@ -1098,7 +1098,7 @@
     ],
     "palette_0_1": "0x1e7a00",
     "gif": "05_Goon_Walk_Front.gif",
-    "sha256": "6631792aa857617ad0cd6b75ec9da896b540d942f793bd118593eb5b0bee8597"
+    "sha256": "797c1d65a119571078efdc942f4f1cc7b010d17bd204cf26bcd921df5834e5ea"
   },
   {
     "index": 6,
@@ -1358,7 +1358,7 @@
     ],
     "palette_0_1": "0x1e7a00",
     "gif": "06_Goon_Walk_Side.gif",
-    "sha256": "aca1dc394d97de880291159106f99a96ceb7e274e039bae88280c8967ca66ee8"
+    "sha256": "f38b878fa8044103a22d75329e2198402d7a3964e1b200c277b488c7c5140dbb"
   },
   {
     "index": 7,
@@ -1618,7 +1618,7 @@
     ],
     "palette_0_1": "0x1e7a00",
     "gif": "07_Goon_Walk_Back.gif",
-    "sha256": "56feb70676ee528e62ec9136d7e71cd61d49a719f9fba023323c212a9e8fc161"
+    "sha256": "cbadd6839e1fa77ffb6cde0f17c8677156e2c56396d959462bad09dca6880333"
   },
   {
     "index": 8,
@@ -1878,7 +1878,7 @@
     ],
     "palette_0_1": "0x1e7b00",
     "gif": "08_Daisy_Walk_Front.gif",
-    "sha256": "5eebb9b9914be0f2f51c1b7cfcce40e4b35187c17b326694beb1735e6a483ebb"
+    "sha256": "80f339b407c4d364efdf350b17f7842326edbe48972f91888fb1bba5e5bd688b"
   },
   {
     "index": 9,
@@ -2138,7 +2138,7 @@
     ],
     "palette_0_1": "0x1e7b00",
     "gif": "09_Daisy_Walk_Side.gif",
-    "sha256": "f75e3b46f7ba003e4c3822ce03c9eb98b7514779bae7ee692e5c9247e1881743"
+    "sha256": "a5a5bae78084d8b50817cae9e3caae0a5fb8b67af5b40d2cf188ffc4fc776d3f"
   },
   {
     "index": 10,
@@ -2398,7 +2398,7 @@
     ],
     "palette_0_1": "0x1e7b00",
     "gif": "10_Daisy_Walk_Back.gif",
-    "sha256": "f6cc8d7ccdbc5cc666b1ec753ded982d0f0353033c084ef9bda634fd02695ecb"
+    "sha256": "90a89f81e8e7f54b6a326ec46788585ec6faa1038cd73e88f8f57a9ceeac836b"
   },
   {
     "index": 11,
@@ -2459,7 +2459,7 @@
       }
     ],
     "palette_0_1": "0x1e7b00",
-    "sha256": "91b727c8f0d1deed1d5fdbe0d70053fea89c73e1b67c7d586da43251bbb7b6f4"
+    "sha256": "51f4a458925ac56645cebcc62407442f6bdcb934994bebf9e9ca19157f8df1a7"
   },
   {
     "index": 12,
@@ -2719,7 +2719,7 @@
     ],
     "palette_0_1": "0x1e7b80",
     "gif": "12_Donald_Walk_Front.gif",
-    "sha256": "3e0942d620317e0d25bb7d5924a8b53c21f572d0c356b5f6e79c7bd3618085b6"
+    "sha256": "e1c1d28a88050141c5716a948985614c22c55268ff6e96d1c1214e62d4447c25"
   },
   {
     "index": 13,
@@ -2979,7 +2979,7 @@
     ],
     "palette_0_1": "0x1e7b80",
     "gif": "13_Donald_Walk_Side.gif",
-    "sha256": "da8bca373a9004e02bbece38642197a69f9762a82650f2ec9faa8c1d3a4ab27c"
+    "sha256": "f93002f8ddafb4efce16a525e0702189ea5bd48cc4ceb7b08feccd18c3e279d9"
   },
   {
     "index": 14,
@@ -3239,7 +3239,7 @@
     ],
     "palette_0_1": "0x1e7b80",
     "gif": "14_Donald_Walk_Back.gif",
-    "sha256": "2431b7565596959aaf88e287a83a23b0747c3f6cb441c8f8aadc1150dadd755b"
+    "sha256": "31e25169aba851165f06d6aabf33d7900b7e7faa462e45abefa70346b38d1265"
   },
   {
     "index": 15,
@@ -3300,7 +3300,7 @@
       }
     ],
     "palette_0_1": "0x1e7b80",
-    "sha256": "834099052f55b4fba1c668d9cba228b24fa12596ff09a7e9eebeadf214a8f384"
+    "sha256": "cf5372d69d5458fcbac3e865266fdc868f370734db01c16c9607eb876cf4c9a5"
   },
   {
     "index": 16,
@@ -3560,7 +3560,7 @@
     ],
     "palette_0_1": "0x1e7c80",
     "gif": "16_Goofy_Walk_Front.gif",
-    "sha256": "ad4e55d50abf3c004d44712cd3014b4c40f4fdd5e98926b5f45f46657b30af19"
+    "sha256": "4d768786c9e09f73413a6190e64d1252eeca506f22ff34d9a7fde96f7e1e6e69"
   },
   {
     "index": 17,
@@ -3820,7 +3820,7 @@
     ],
     "palette_0_1": "0x1e7c80",
     "gif": "17_Goofy_Walk_Side.gif",
-    "sha256": "79a060931e498150c6b1f7e7e9ea0f3ddf18f21d7c8d7b11f46249370aa66cdc"
+    "sha256": "14c8f7bf10bed966fcc4e1f95b61939dda62b61bb99110b6f463d0eba8a5e6ec"
   },
   {
     "index": 18,
@@ -4080,7 +4080,7 @@
     ],
     "palette_0_1": "0x1e7c80",
     "gif": "18_Goofy_Walk_Back.gif",
-    "sha256": "f66a7257179096ed95929e02cfbe0c201e555ea5c0b10bf820ee9e303b8719e2"
+    "sha256": "7b183080cf0559320a90bfb628dc8c287335a7953dcb023bdb97f4bf9a9f8668"
   },
   {
     "index": 19,
@@ -4141,7 +4141,7 @@
       }
     ],
     "palette_0_1": "0x1e7c80",
-    "sha256": "c94dde90c0e7638dee4b9d9aa83b914f543fadd5f78528db32b38083ca205584"
+    "sha256": "8b86c47999bedb046f37f5773fd8b008f9ba80a3ecd0f2d23038df55d735afe3"
   },
   {
     "index": 20,
@@ -4401,7 +4401,7 @@
     ],
     "palette_0_1": "0x1e7d00",
     "gif": "20_Minnie_Walk_Front.gif",
-    "sha256": "cfa6051cee6cede96e8fdc5e0122bdca9afc52ecb937106e9da7c8ce424c6556"
+    "sha256": "c228fd2fdd4d687609367a4d25a3648efc833133289bf0aeb89804702c4f1698"
   },
   {
     "index": 21,
@@ -4661,7 +4661,7 @@
     ],
     "palette_0_1": "0x1e7d00",
     "gif": "21_Minnie_Walk_Side.gif",
-    "sha256": "9051f6f0a79bcc777b4fbdb2fe707dc2a003e0f1c672c1d8799905ccf0f4648b"
+    "sha256": "3b5e398ab3cc4ab11c589de08d82cdee73a3e0148c91d8801c1f9c990557bc93"
   },
   {
     "index": 22,
@@ -4921,7 +4921,7 @@
     ],
     "palette_0_1": "0x1e7d00",
     "gif": "22_Minnie_Walk_Back.gif",
-    "sha256": "2d457546185a193dce9b801992645acce26296cfa07d905aa3a7e412962e7f51"
+    "sha256": "540c124805e671ce96e07b801721281d736e50c89604c88584124d8a5610fa68"
   },
   {
     "index": 23,
@@ -4982,7 +4982,7 @@
       }
     ],
     "palette_0_1": "0x1e7d00",
-    "sha256": "7f6b4e9dfcf0356eca9a8cc76061b345d6f0d9c4690fee83e87585a1d37b5b83"
+    "sha256": "7489df7257786e36ea831a7be5b2b2e9bd9a0cf8428e0dc6074c06d8c4e95a42"
   },
   {
     "index": 24,
@@ -6764,7 +6764,8 @@
         "also_at": []
       }
     ],
+    "palette_0_1": "0x1e7d80",
     "gif": "36_Casey_Jr.gif",
-    "sha256": "58aece091d7f11bb05c495d98a240a0b5fe2ee707f9683d28ebda943c1e47c9b"
+    "sha256": "1f16742bc950a3998a3cb474e3d0e95555e8db730dfd88c022ef9ccd454f2ae7"
   }
 ]

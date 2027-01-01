@@ -35,7 +35,8 @@ from PIL import Image
 from maps import ROOT, read_rom
 
 PALETTE_AT = 0x1b0200
-CHARACTERS = ("Goon", "Mickey", "Daisy", "Donald", "Pluto", "Goofy", "Minnie")
+CHARACTERS = ("Goon", "Mickey", "Daisy", "Donald", "Pluto", "Goofy", "Minnie",
+              "Casey_Jr")
 COLUMNS = 10
 
 # (file stem, description, [(bank, address)...], single-frame poses?)
@@ -98,9 +99,9 @@ def bank_at(bank, address):
 
 
 def character_pair(stem):
-    character=stem.split("_")[0]
-    if character in CHARACTERS:
-        return bank_at(0x79, 0x7a00+CHARACTERS.index(character)*0x80)
+    for i, character in enumerate(CHARACTERS):
+        if stem==character or stem.startswith(character+"_"):
+            return bank_at(0x79, 0x7a00+i*0x80)
     return None
 
 
@@ -164,7 +165,10 @@ def extent(frames):
 
 def draw(rom, palettes, frame, image, left, top, ax, ay):
     px=image.load()
-    for i, (dy, dx, attr) in enumerate(frame["entries"]):
+    # In CGB mode the first opaque OAM pixel wins. Paint back to front,
+    # retaining the original piece index for its pair of VRAM tiles.
+    for i in reversed(range(len(frame["entries"]))):
+        dy, dx, attr=frame["entries"][i]
         flip_x, flip_y, palette=attr&0x20, attr&0x40, attr&7
         for half in range(2):
             tile=2*i+(half^(1 if flip_y else 0))

@@ -14,7 +14,7 @@ import hashlib
 import io
 import json
 import sys
-from PIL import ImageSequence
+from PIL import ImageChops, ImageSequence
 from maps import ROOT, read_rom
 import export_sprites as sprites
 
@@ -54,11 +54,22 @@ def check_sheets(rom):
         ok=(len(frames)==len(entry["frames"])
             and hashlib.sha256(path.read_bytes()).hexdigest()==entry["sha256"]
             and image.tobytes()==sprites.Image.open(path).convert("RGBA").tobytes())
+        preview=ROOT/"images/thumbs/MRA_sprites"/path.name
+        size=tuple(2*n for n in cells[0].size)
+        with sprites.Image.open(preview) as still:
+            ok &= still.convert("RGBA")==cells[0].resize(size, sprites.Image.NEAREST)
         if "gif" in entry:
+            with sprites.Image.open(preview.with_suffix(".gif")) as animation:
+                ok &= animation.n_frames==len(cells)
+                for cell, frame in zip(cells, ImageSequence.Iterator(animation)):
+                    ok &= frame.convert("RGBA").tobytes()==cell.resize(
+                        size, sprites.Image.NEAREST).tobytes()
+                    ok &= frame.info["duration"]==100
             with sprites.Image.open(path.with_suffix(".gif")) as animation:
                 ok &= animation.n_frames==len(cells)
                 for cell, frame in zip(cells, ImageSequence.Iterator(animation)):
                     ok &= frame.convert("RGBA").tobytes()==cell.tobytes()
+                    ok &= frame.info["duration"]==100
         if not ok:
             bad+=1
             print("MISMATCH", entry["file"])
@@ -111,6 +122,63 @@ def match(rom, frames, state):
                     return (frame, False)
             return (frame, True)
     return None
+
+
+def check_rendered(p, rom, frames, walker):
+    """Compare opaque pixels with PyBoy, independently of our OAM draw order."""
+    seen=set()
+    for i, character in enumerate(sprites.CHARACTERS):
+        railway=character=="Casey_Jr"
+        for direction in ([None] if railway else ["down", "right", "up"]):
+            p.load_state(io.BytesIO(walker.read_bytes()))
+            if railway:
+                # Let the railway entry point select the character and fade.
+                p.memory[0xc1a9]=1
+                p.register_file.PC=0x3817
+                p.tick(100, False)
+            else:
+                p.memory[0xc12f]=0x80|i
+                p.register_file.PC=0xc20e
+                p.tick(24, False)
+                p.button_press(direction)
+            for _ in range(65):
+                # Disable scenery priority. The next screen uses this OAM.
+                p.memory[0xff40]&=0xfe
+                objects, palette, vram=live(p)
+                objects=[o for o in objects if o[3]&8]  # omit railway smoke
+                result=match(rom, frames, (objects, palette, vram))
+                p.tick(1, True)
+                if not result:
+                    continue
+                frame, correct=result
+                stem=frame["stem"]
+                key=(stem, frame["index"])
+                if key in seen or not (stem==character or stem.startswith(character+"_Walk_")):
+                    continue
+                assert correct, key
+                image, _, (w, h, ax, ay)=sprites.sheet(
+                    rom, sprites.read_palettes(rom, stem), [frame])
+                dy, dx, _=frame["entries"][0]
+                x=objects[0][1]-8-sprites.signed(dx)-ax
+                y=objects[0][0]-16-sprites.signed(dy)-ay
+                screen=p.screen.image.crop((x, y, x+w, y+h))
+                mask=image.getchannel("A")
+                # Sheets retain the whole train, even on overfull scanlines.
+                for row in range(h):
+                    if sum(oy-16<=y+row<oy for oy, *_ in objects)>10:
+                        mask.paste(0, (0, row, w, row+1))
+                diff=ImageChops.difference(image, screen).convert("RGB")
+                assert not ImageChops.multiply(diff, mask.convert("RGB")).getbbox(), key
+                seen.add(key)
+            if direction:
+                p.button_release(direction)
+                p.tick(2, False)
+    print(f"rendered: {len(seen)} distinct walking and railway frames matched")
+    expected={(f["stem"], f["index"]) for f in frames
+              if "_Walk_" in f["stem"] or f["stem"]=="Casey_Jr"}
+    if expected-seen:
+        print("unseen frames:", sorted(expected-seen))
+    return len(expected-seen)
 
 
 def main():
@@ -170,6 +238,7 @@ def main():
             p.tick(5, False)
         print(f"walking from {walker.name}: {len(walked)} distinct ROM frames seen")
         failures+=len(walked)<40
+        failures+=check_rendered(p, rom, frames, walker)
     failures+=palette_bad
     print(f"palette mismatches: {palette_bad}")
     p.stop(save=False)
