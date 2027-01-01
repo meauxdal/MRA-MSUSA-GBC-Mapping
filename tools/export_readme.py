@@ -158,14 +158,16 @@ def sprites():
     folder = IMG/"sprites"/"MRA"
     cells = []
     entries = manifest(folder)
-    # Keep the numbered downloads stable while lining up the two sets of views.
+    # Keep the numbered downloads stable. Goon has no fourth poses sheet.
+    goon = [e for e in entries if e["name"].startswith("Goon Walk ")]
+    entries = [e for e in entries if e not in goon]
     order = ("Walk Front", "Walk Side", "Walk Back", "Stills",
              "Dig Front", "Dig Side", "Dig Back", "Scratch")
     pluto = {"Pluto " + action: i for i, action in enumerate(order)}
     first = next(i for i, e in enumerate(entries) if e["name"] in pluto)
     group = [e for e in entries if e["name"] in pluto]
     entries = [e for e in entries if e["name"] not in pluto]
-    entries[first:first] = sorted(group, key=lambda e: pluto[e["name"]])
+    entries[first:first] = goon + sorted(group, key=lambda e: pluto[e["name"]])
     for e in entries:
         if e["name"] == "Pluto Walk Front":
             cells.extend([""] * (-len(cells) % PER_ROW))

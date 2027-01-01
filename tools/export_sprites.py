@@ -35,7 +35,7 @@ from PIL import Image
 from maps import ROOT, read_rom
 
 PALETTE_AT = 0x1b0200
-CHARACTERS = ("Pete", "Mickey", "Daisy", "Donald", "Pluto", "Goofy", "Minnie")
+CHARACTERS = ("Goon", "Mickey", "Daisy", "Donald", "Pluto", "Goofy", "Minnie")
 COLUMNS = 10
 
 # (file stem, description, [(bank, address)...], single-frame poses?)
@@ -46,9 +46,9 @@ SHEETS = [
     ("Mickey_Poses", "Mickey standing poses (front, side, back)",
      [(0x6d, 0x7400), (0x6d, 0x7800), (0x6d, 0x7c00),
       (0x6e, 0x6400), (0x6e, 0x6800), (0x6e, 0x6c00)]),
-    ("Pete_Walk_Front", "Pete walking toward the camera", [(0x6d, 0x4c00)]),
-    ("Pete_Walk_Side", "Pete walking sideways", [(0x6e, 0x4000)]),
-    ("Pete_Walk_Back", "Pete walking away", [(0x6f, 0x4000)]),
+    ("Goon_Walk_Front", "Goon walking toward the camera", [(0x6d, 0x4c00)]),
+    ("Goon_Walk_Side", "Goon walking sideways", [(0x6e, 0x4000)]),
+    ("Goon_Walk_Back", "Goon walking away", [(0x6f, 0x4000)]),
     ("Daisy_Walk_Front", "Daisy walking toward the camera", [(0x73, 0x4000)]),
     ("Daisy_Walk_Side", "Daisy walking sideways", [(0x74, 0x4000)]),
     ("Daisy_Walk_Back", "Daisy walking away", [(0x75, 0x4000)]),

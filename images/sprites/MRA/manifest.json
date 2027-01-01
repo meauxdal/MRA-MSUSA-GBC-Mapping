@@ -842,9 +842,9 @@
   },
   {
     "index": 5,
-    "name": "Pete Walk Front",
-    "file": "05_Pete_Walk_Front.png",
-    "identification": "Pete walking toward the camera",
+    "name": "Goon Walk Front",
+    "file": "05_Goon_Walk_Front.png",
+    "identification": "Goon walking toward the camera",
     "cell_width": 34,
     "cell_height": 52,
     "anchor": [
@@ -1097,14 +1097,14 @@
       }
     ],
     "palette_0_1": "0x1e7a00",
-    "gif": "05_Pete_Walk_Front.gif",
+    "gif": "05_Goon_Walk_Front.gif",
     "sha256": "6631792aa857617ad0cd6b75ec9da896b540d942f793bd118593eb5b0bee8597"
   },
   {
     "index": 6,
-    "name": "Pete Walk Side",
-    "file": "06_Pete_Walk_Side.png",
-    "identification": "Pete walking sideways",
+    "name": "Goon Walk Side",
+    "file": "06_Goon_Walk_Side.png",
+    "identification": "Goon walking sideways",
     "cell_width": 40,
     "cell_height": 54,
     "anchor": [
@@ -1357,14 +1357,14 @@
       }
     ],
     "palette_0_1": "0x1e7a00",
-    "gif": "06_Pete_Walk_Side.gif",
+    "gif": "06_Goon_Walk_Side.gif",
     "sha256": "aca1dc394d97de880291159106f99a96ceb7e274e039bae88280c8967ca66ee8"
   },
   {
     "index": 7,
-    "name": "Pete Walk Back",
-    "file": "07_Pete_Walk_Back.png",
-    "identification": "Pete walking away",
+    "name": "Goon Walk Back",
+    "file": "07_Goon_Walk_Back.png",
+    "identification": "Goon walking away",
     "cell_width": 34,
     "cell_height": 53,
     "anchor": [
@@ -1617,7 +1617,7 @@
       }
     ],
     "palette_0_1": "0x1e7a00",
-    "gif": "07_Pete_Walk_Back.gif",
+    "gif": "07_Goon_Walk_Back.gif",
     "sha256": "56feb70676ee528e62ec9136d7e71cd61d49a719f9fba023323c212a9e8fc161"
   },
   {
