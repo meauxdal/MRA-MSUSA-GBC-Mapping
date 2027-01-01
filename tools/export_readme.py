@@ -46,7 +46,7 @@ def cell(name, src, set_name, links):
 
 def table(cells, columns=PER_ROW):
     rows = [cells[i:i+columns] for i in range(0, len(cells), columns)]
-    body = "\n".join("<tr>\n" + "\n".join(filter(None, r)) + "\n</tr>" for r in rows)
+    body = "\n".join("<tr>\n" + "\n".join(r) + "\n</tr>" for r in rows)
     return f"<table>\n{body}\n</table>"
 
 
@@ -158,19 +158,17 @@ def sprites():
     folder = IMG/"sprites"/"MRA"
     cells = []
     entries = manifest(folder)
-    # Keep the numbered downloads stable. Goon has no fourth poses sheet.
-    goon = [e for e in entries if e["name"].startswith("Goon Walk ")]
-    entries = [e for e in entries if e not in goon]
-    order = ("Walk Front", "Walk Side", "Walk Back", "Stills",
-             "Dig Front", "Dig Side", "Dig Back", "Scratch")
-    pluto = {"Pluto " + action: i for i, action in enumerate(order)}
-    first = next(i for i, e in enumerate(entries) if e["name"] in pluto)
-    group = [e for e in entries if e["name"] in pluto]
-    entries = [e for e in entries if e["name"] not in pluto]
-    entries[first:first] = goon + sorted(group, key=lambda e: pluto[e["name"]])
+    # Arrange the gallery independently of the numbered downloads.
+    order = (
+        "Pluto Walk Front", "Pluto Walk Side", "Pluto Walk Back", "Pluto Stills",
+        "Pluto Dig Front", "Pluto Dig Side", "Pluto Dig Back", "Pluto Scratch",
+        "Goon Walk Front", "Goon Walk Side", "Goon Walk Back", "Casey Jr",
+    )
+    group = {e["name"]: e for e in entries if e["name"] in order}
+    entries = [e for e in entries if e["name"] not in group]
+    first_item = next(i for i, e in enumerate(entries) if e["name"] == "Nuts")
+    entries[first_item:first_item] = [group[name] for name in order]
     for e in entries:
-        if e["name"] == "Pluto Walk Front":
-            cells.extend([""] * (-len(cells) % PER_ROW))
         sheet = folder/e["file"]
         w, h = e["cell_width"], e["cell_height"]
         count = len(e["frames"]) if "gif" in e else 1
@@ -244,7 +242,7 @@ def main():
         cells = build()
         columns = {"mra-karts": 5, "msusa-karts": 3}.get(name, PER_ROW)
         text = text[:i] + "\n" + table(cells, columns) + "\n" + text[j:]
-        print(f"{name}: {sum(bool(cell) for cell in cells)} entries")
+        print(f"{name}: {len(cells)} entries")
     readme.write_bytes(text.encode("utf-8"))
 
 

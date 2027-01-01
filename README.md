@@ -325,11 +325,6 @@ Pluto’s animations show him walking, digging and scratching. **Pluto Stills** 
 <td align="center" valign="top"><a href="images/sprites/MRA/23_Minnie_Poses.png"><img src="images/thumbs/MRA_sprites/23_Minnie_Poses.png" width="72" height="134" alt="Minnie Poses"></a><br>Minnie Poses<br><sub><a href="images/sprites/MRA/23_Minnie_Poses.png">PNG</a></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top"><a href="images/sprites/MRA/05_Goon_Walk_Front.png"><img src="images/thumbs/MRA_sprites/05_Goon_Walk_Front.gif" width="68" height="104" alt="Goon Walk Front"></a><br>Goon Walk Front<br><sub><a href="images/sprites/MRA/05_Goon_Walk_Front.png">PNG</a> · <a href="images/sprites/MRA/05_Goon_Walk_Front.gif">GIF</a></sub></td>
-<td align="center" valign="top"><a href="images/sprites/MRA/06_Goon_Walk_Side.png"><img src="images/thumbs/MRA_sprites/06_Goon_Walk_Side.gif" width="80" height="108" alt="Goon Walk Side"></a><br>Goon Walk Side<br><sub><a href="images/sprites/MRA/06_Goon_Walk_Side.png">PNG</a> · <a href="images/sprites/MRA/06_Goon_Walk_Side.gif">GIF</a></sub></td>
-<td align="center" valign="top"><a href="images/sprites/MRA/07_Goon_Walk_Back.png"><img src="images/thumbs/MRA_sprites/07_Goon_Walk_Back.gif" width="68" height="106" alt="Goon Walk Back"></a><br>Goon Walk Back<br><sub><a href="images/sprites/MRA/07_Goon_Walk_Back.png">PNG</a> · <a href="images/sprites/MRA/07_Goon_Walk_Back.gif">GIF</a></sub></td>
-</tr>
-<tr>
 <td align="center" valign="top"><a href="images/sprites/MRA/24_Pluto_Walk_Front.png"><img src="images/thumbs/MRA_sprites/24_Pluto_Walk_Front.gif" width="74" height="140" alt="Pluto Walk Front"></a><br>Pluto Walk Front<br><sub><a href="images/sprites/MRA/24_Pluto_Walk_Front.png">PNG</a> · <a href="images/sprites/MRA/24_Pluto_Walk_Front.gif">GIF</a></sub></td>
 <td align="center" valign="top"><a href="images/sprites/MRA/27_Pluto_Walk_Side.png"><img src="images/thumbs/MRA_sprites/27_Pluto_Walk_Side.gif" width="118" height="114" alt="Pluto Walk Side"></a><br>Pluto Walk Side<br><sub><a href="images/sprites/MRA/27_Pluto_Walk_Side.png">PNG</a> · <a href="images/sprites/MRA/27_Pluto_Walk_Side.gif">GIF</a></sub></td>
 <td align="center" valign="top"><a href="images/sprites/MRA/25_Pluto_Walk_Back.png"><img src="images/thumbs/MRA_sprites/25_Pluto_Walk_Back.gif" width="86" height="134" alt="Pluto Walk Back"></a><br>Pluto Walk Back<br><sub><a href="images/sprites/MRA/25_Pluto_Walk_Back.png">PNG</a> · <a href="images/sprites/MRA/25_Pluto_Walk_Back.gif">GIF</a></sub></td>
@@ -342,13 +337,16 @@ Pluto’s animations show him walking, digging and scratching. **Pluto Stills** 
 <td align="center" valign="top"><a href="images/sprites/MRA/30_Pluto_Scratch.png"><img src="images/thumbs/MRA_sprites/30_Pluto_Scratch.gif" width="88" height="98" alt="Pluto Scratch"></a><br>Pluto Scratch<br><sub><a href="images/sprites/MRA/30_Pluto_Scratch.png">PNG</a> · <a href="images/sprites/MRA/30_Pluto_Scratch.gif">GIF</a></sub></td>
 </tr>
 <tr>
+<td align="center" valign="top"><a href="images/sprites/MRA/05_Goon_Walk_Front.png"><img src="images/thumbs/MRA_sprites/05_Goon_Walk_Front.gif" width="68" height="104" alt="Goon Walk Front"></a><br>Goon Walk Front<br><sub><a href="images/sprites/MRA/05_Goon_Walk_Front.png">PNG</a> · <a href="images/sprites/MRA/05_Goon_Walk_Front.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/sprites/MRA/06_Goon_Walk_Side.png"><img src="images/thumbs/MRA_sprites/06_Goon_Walk_Side.gif" width="80" height="108" alt="Goon Walk Side"></a><br>Goon Walk Side<br><sub><a href="images/sprites/MRA/06_Goon_Walk_Side.png">PNG</a> · <a href="images/sprites/MRA/06_Goon_Walk_Side.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/sprites/MRA/07_Goon_Walk_Back.png"><img src="images/thumbs/MRA_sprites/07_Goon_Walk_Back.gif" width="68" height="106" alt="Goon Walk Back"></a><br>Goon Walk Back<br><sub><a href="images/sprites/MRA/07_Goon_Walk_Back.png">PNG</a> · <a href="images/sprites/MRA/07_Goon_Walk_Back.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/sprites/MRA/36_Casey_Jr.png"><img src="images/thumbs/MRA_sprites/36_Casey_Jr.gif" width="140" height="102" alt="Casey Jr"></a><br>Casey Jr<br><sub><a href="images/sprites/MRA/36_Casey_Jr.png">PNG</a> · <a href="images/sprites/MRA/36_Casey_Jr.gif">GIF</a></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top"><a href="images/sprites/MRA/32_Nuts.png"><img src="images/thumbs/MRA_sprites/32_Nuts.gif" width="32" height="34" alt="Nuts"></a><br>Nuts<br><sub><a href="images/sprites/MRA/32_Nuts.png">PNG</a> · <a href="images/sprites/MRA/32_Nuts.gif">GIF</a></sub></td>
 <td align="center" valign="top"><a href="images/sprites/MRA/33_Railroad_Penny.png"><img src="images/thumbs/MRA_sprites/33_Railroad_Penny.gif" width="34" height="32" alt="Railroad Penny"></a><br>Railroad Penny<br><sub><a href="images/sprites/MRA/33_Railroad_Penny.png">PNG</a> · <a href="images/sprites/MRA/33_Railroad_Penny.gif">GIF</a></sub></td>
 <td align="center" valign="top"><a href="images/sprites/MRA/34_Railroad_Penny_Outline.png"><img src="images/thumbs/MRA_sprites/34_Railroad_Penny_Outline.gif" width="34" height="32" alt="Railroad Penny Outline"></a><br>Railroad Penny Outline<br><sub><a href="images/sprites/MRA/34_Railroad_Penny_Outline.png">PNG</a> · <a href="images/sprites/MRA/34_Railroad_Penny_Outline.gif">GIF</a></sub></td>
 <td align="center" valign="top"><a href="images/sprites/MRA/35_Disney_Dollar.png"><img src="images/thumbs/MRA_sprites/35_Disney_Dollar.gif" width="50" height="38" alt="Disney Dollar"></a><br>Disney Dollar<br><sub><a href="images/sprites/MRA/35_Disney_Dollar.png">PNG</a> · <a href="images/sprites/MRA/35_Disney_Dollar.gif">GIF</a></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top"><a href="images/sprites/MRA/36_Casey_Jr.png"><img src="images/thumbs/MRA_sprites/36_Casey_Jr.gif" width="140" height="102" alt="Casey Jr"></a><br>Casey Jr<br><sub><a href="images/sprites/MRA/36_Casey_Jr.png">PNG</a> · <a href="images/sprites/MRA/36_Casey_Jr.gif">GIF</a></sub></td>
 </tr>
 </table>
 <!-- /table -->
