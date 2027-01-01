@@ -209,6 +209,83 @@ The English game calls Magica De Spell's Caravan (manual, p. 8) **Magica De Spel
 </table>
 <!-- /table -->
 
+### Racing cars and boats
+
+Each transparent PNG shows 32 headings in game order. The GIF turns the vehicle through those headings at 3× size. The first four car and boat pairs use the manual’s car numbering. V8 is the extra body at table index 8, shared by both modes. The gallery pairs each body with all five drivers and shows the three opponent colours from the sample race. Some combinations were assembled outside normal play.
+
+<!-- table:mra-karts -->
+<table>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MRA/V0_D0.png"><img src="images/thumbs/MRA_karts/V0_D0.png" width="96" height="96" alt="Mickey · Car 1"></a><br>Mickey · Car 1<br><sub><a href="images/karts/MRA/V0_D0.png">PNG</a> · <a href="images/karts/MRA/V0_D0.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V0_D1.png"><img src="images/thumbs/MRA_karts/V0_D1.png" width="96" height="96" alt="Minnie · Car 1"></a><br>Minnie · Car 1<br><sub><a href="images/karts/MRA/V0_D1.png">PNG</a> · <a href="images/karts/MRA/V0_D1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V0_D2.png"><img src="images/thumbs/MRA_karts/V0_D2.png" width="96" height="96" alt="Donald · Car 1"></a><br>Donald · Car 1<br><sub><a href="images/karts/MRA/V0_D2.png">PNG</a> · <a href="images/karts/MRA/V0_D2.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V0_D3.png"><img src="images/thumbs/MRA_karts/V0_D3.png" width="96" height="96" alt="Daisy · Car 1"></a><br>Daisy · Car 1<br><sub><a href="images/karts/MRA/V0_D3.png">PNG</a> · <a href="images/karts/MRA/V0_D3.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V0_D4.png"><img src="images/thumbs/MRA_karts/V0_D4.png" width="96" height="96" alt="Goofy · Car 1"></a><br>Goofy · Car 1<br><sub><a href="images/karts/MRA/V0_D4.png">PNG</a> · <a href="images/karts/MRA/V0_D4.gif">GIF</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MRA/V1_D0.png"><img src="images/thumbs/MRA_karts/V1_D0.png" width="96" height="96" alt="Mickey · Boat 1"></a><br>Mickey · Boat 1<br><sub><a href="images/karts/MRA/V1_D0.png">PNG</a> · <a href="images/karts/MRA/V1_D0.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V1_D1.png"><img src="images/thumbs/MRA_karts/V1_D1.png" width="96" height="96" alt="Minnie · Boat 1"></a><br>Minnie · Boat 1<br><sub><a href="images/karts/MRA/V1_D1.png">PNG</a> · <a href="images/karts/MRA/V1_D1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V1_D2.png"><img src="images/thumbs/MRA_karts/V1_D2.png" width="96" height="96" alt="Donald · Boat 1"></a><br>Donald · Boat 1<br><sub><a href="images/karts/MRA/V1_D2.png">PNG</a> · <a href="images/karts/MRA/V1_D2.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V1_D3.png"><img src="images/thumbs/MRA_karts/V1_D3.png" width="96" height="96" alt="Daisy · Boat 1"></a><br>Daisy · Boat 1<br><sub><a href="images/karts/MRA/V1_D3.png">PNG</a> · <a href="images/karts/MRA/V1_D3.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V1_D4.png"><img src="images/thumbs/MRA_karts/V1_D4.png" width="96" height="96" alt="Goofy · Boat 1"></a><br>Goofy · Boat 1<br><sub><a href="images/karts/MRA/V1_D4.png">PNG</a> · <a href="images/karts/MRA/V1_D4.gif">GIF</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MRA/V2_D0.png"><img src="images/thumbs/MRA_karts/V2_D0.png" width="96" height="96" alt="Mickey · Car 2"></a><br>Mickey · Car 2<br><sub><a href="images/karts/MRA/V2_D0.png">PNG</a> · <a href="images/karts/MRA/V2_D0.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V2_D1.png"><img src="images/thumbs/MRA_karts/V2_D1.png" width="96" height="96" alt="Minnie · Car 2"></a><br>Minnie · Car 2<br><sub><a href="images/karts/MRA/V2_D1.png">PNG</a> · <a href="images/karts/MRA/V2_D1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V2_D2.png"><img src="images/thumbs/MRA_karts/V2_D2.png" width="96" height="96" alt="Donald · Car 2"></a><br>Donald · Car 2<br><sub><a href="images/karts/MRA/V2_D2.png">PNG</a> · <a href="images/karts/MRA/V2_D2.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V2_D3.png"><img src="images/thumbs/MRA_karts/V2_D3.png" width="96" height="96" alt="Daisy · Car 2"></a><br>Daisy · Car 2<br><sub><a href="images/karts/MRA/V2_D3.png">PNG</a> · <a href="images/karts/MRA/V2_D3.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V2_D4.png"><img src="images/thumbs/MRA_karts/V2_D4.png" width="96" height="96" alt="Goofy · Car 2"></a><br>Goofy · Car 2<br><sub><a href="images/karts/MRA/V2_D4.png">PNG</a> · <a href="images/karts/MRA/V2_D4.gif">GIF</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MRA/V3_D0.png"><img src="images/thumbs/MRA_karts/V3_D0.png" width="96" height="96" alt="Mickey · Boat 2"></a><br>Mickey · Boat 2<br><sub><a href="images/karts/MRA/V3_D0.png">PNG</a> · <a href="images/karts/MRA/V3_D0.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V3_D1.png"><img src="images/thumbs/MRA_karts/V3_D1.png" width="96" height="96" alt="Minnie · Boat 2"></a><br>Minnie · Boat 2<br><sub><a href="images/karts/MRA/V3_D1.png">PNG</a> · <a href="images/karts/MRA/V3_D1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V3_D2.png"><img src="images/thumbs/MRA_karts/V3_D2.png" width="96" height="96" alt="Donald · Boat 2"></a><br>Donald · Boat 2<br><sub><a href="images/karts/MRA/V3_D2.png">PNG</a> · <a href="images/karts/MRA/V3_D2.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V3_D3.png"><img src="images/thumbs/MRA_karts/V3_D3.png" width="96" height="96" alt="Daisy · Boat 2"></a><br>Daisy · Boat 2<br><sub><a href="images/karts/MRA/V3_D3.png">PNG</a> · <a href="images/karts/MRA/V3_D3.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V3_D4.png"><img src="images/thumbs/MRA_karts/V3_D4.png" width="96" height="96" alt="Goofy · Boat 2"></a><br>Goofy · Boat 2<br><sub><a href="images/karts/MRA/V3_D4.png">PNG</a> · <a href="images/karts/MRA/V3_D4.gif">GIF</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MRA/V4_D0.png"><img src="images/thumbs/MRA_karts/V4_D0.png" width="96" height="96" alt="Mickey · Car 3"></a><br>Mickey · Car 3<br><sub><a href="images/karts/MRA/V4_D0.png">PNG</a> · <a href="images/karts/MRA/V4_D0.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V4_D1.png"><img src="images/thumbs/MRA_karts/V4_D1.png" width="96" height="96" alt="Minnie · Car 3"></a><br>Minnie · Car 3<br><sub><a href="images/karts/MRA/V4_D1.png">PNG</a> · <a href="images/karts/MRA/V4_D1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V4_D2.png"><img src="images/thumbs/MRA_karts/V4_D2.png" width="96" height="96" alt="Donald · Car 3"></a><br>Donald · Car 3<br><sub><a href="images/karts/MRA/V4_D2.png">PNG</a> · <a href="images/karts/MRA/V4_D2.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V4_D3.png"><img src="images/thumbs/MRA_karts/V4_D3.png" width="96" height="96" alt="Daisy · Car 3"></a><br>Daisy · Car 3<br><sub><a href="images/karts/MRA/V4_D3.png">PNG</a> · <a href="images/karts/MRA/V4_D3.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V4_D4.png"><img src="images/thumbs/MRA_karts/V4_D4.png" width="96" height="96" alt="Goofy · Car 3"></a><br>Goofy · Car 3<br><sub><a href="images/karts/MRA/V4_D4.png">PNG</a> · <a href="images/karts/MRA/V4_D4.gif">GIF</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MRA/V5_D0.png"><img src="images/thumbs/MRA_karts/V5_D0.png" width="96" height="96" alt="Mickey · Boat 3"></a><br>Mickey · Boat 3<br><sub><a href="images/karts/MRA/V5_D0.png">PNG</a> · <a href="images/karts/MRA/V5_D0.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V5_D1.png"><img src="images/thumbs/MRA_karts/V5_D1.png" width="96" height="96" alt="Minnie · Boat 3"></a><br>Minnie · Boat 3<br><sub><a href="images/karts/MRA/V5_D1.png">PNG</a> · <a href="images/karts/MRA/V5_D1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V5_D2.png"><img src="images/thumbs/MRA_karts/V5_D2.png" width="96" height="96" alt="Donald · Boat 3"></a><br>Donald · Boat 3<br><sub><a href="images/karts/MRA/V5_D2.png">PNG</a> · <a href="images/karts/MRA/V5_D2.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V5_D3.png"><img src="images/thumbs/MRA_karts/V5_D3.png" width="96" height="96" alt="Daisy · Boat 3"></a><br>Daisy · Boat 3<br><sub><a href="images/karts/MRA/V5_D3.png">PNG</a> · <a href="images/karts/MRA/V5_D3.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V5_D4.png"><img src="images/thumbs/MRA_karts/V5_D4.png" width="96" height="96" alt="Goofy · Boat 3"></a><br>Goofy · Boat 3<br><sub><a href="images/karts/MRA/V5_D4.png">PNG</a> · <a href="images/karts/MRA/V5_D4.gif">GIF</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MRA/V6_D0.png"><img src="images/thumbs/MRA_karts/V6_D0.png" width="96" height="96" alt="Mickey · Car 4"></a><br>Mickey · Car 4<br><sub><a href="images/karts/MRA/V6_D0.png">PNG</a> · <a href="images/karts/MRA/V6_D0.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V6_D1.png"><img src="images/thumbs/MRA_karts/V6_D1.png" width="96" height="96" alt="Minnie · Car 4"></a><br>Minnie · Car 4<br><sub><a href="images/karts/MRA/V6_D1.png">PNG</a> · <a href="images/karts/MRA/V6_D1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V6_D2.png"><img src="images/thumbs/MRA_karts/V6_D2.png" width="96" height="96" alt="Donald · Car 4"></a><br>Donald · Car 4<br><sub><a href="images/karts/MRA/V6_D2.png">PNG</a> · <a href="images/karts/MRA/V6_D2.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V6_D3.png"><img src="images/thumbs/MRA_karts/V6_D3.png" width="96" height="96" alt="Daisy · Car 4"></a><br>Daisy · Car 4<br><sub><a href="images/karts/MRA/V6_D3.png">PNG</a> · <a href="images/karts/MRA/V6_D3.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V6_D4.png"><img src="images/thumbs/MRA_karts/V6_D4.png" width="96" height="96" alt="Goofy · Car 4"></a><br>Goofy · Car 4<br><sub><a href="images/karts/MRA/V6_D4.png">PNG</a> · <a href="images/karts/MRA/V6_D4.gif">GIF</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MRA/V7_D0.png"><img src="images/thumbs/MRA_karts/V7_D0.png" width="96" height="96" alt="Mickey · Boat 4"></a><br>Mickey · Boat 4<br><sub><a href="images/karts/MRA/V7_D0.png">PNG</a> · <a href="images/karts/MRA/V7_D0.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V7_D1.png"><img src="images/thumbs/MRA_karts/V7_D1.png" width="96" height="96" alt="Minnie · Boat 4"></a><br>Minnie · Boat 4<br><sub><a href="images/karts/MRA/V7_D1.png">PNG</a> · <a href="images/karts/MRA/V7_D1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V7_D2.png"><img src="images/thumbs/MRA_karts/V7_D2.png" width="96" height="96" alt="Donald · Boat 4"></a><br>Donald · Boat 4<br><sub><a href="images/karts/MRA/V7_D2.png">PNG</a> · <a href="images/karts/MRA/V7_D2.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V7_D3.png"><img src="images/thumbs/MRA_karts/V7_D3.png" width="96" height="96" alt="Daisy · Boat 4"></a><br>Daisy · Boat 4<br><sub><a href="images/karts/MRA/V7_D3.png">PNG</a> · <a href="images/karts/MRA/V7_D3.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V7_D4.png"><img src="images/thumbs/MRA_karts/V7_D4.png" width="96" height="96" alt="Goofy · Boat 4"></a><br>Goofy · Boat 4<br><sub><a href="images/karts/MRA/V7_D4.png">PNG</a> · <a href="images/karts/MRA/V7_D4.gif">GIF</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MRA/V8_D0.png"><img src="images/thumbs/MRA_karts/V8_D0.png" width="96" height="96" alt="Mickey · V8"></a><br>Mickey · V8<br><sub><a href="images/karts/MRA/V8_D0.png">PNG</a> · <a href="images/karts/MRA/V8_D0.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V8_D1.png"><img src="images/thumbs/MRA_karts/V8_D1.png" width="96" height="96" alt="Minnie · V8"></a><br>Minnie · V8<br><sub><a href="images/karts/MRA/V8_D1.png">PNG</a> · <a href="images/karts/MRA/V8_D1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V8_D2.png"><img src="images/thumbs/MRA_karts/V8_D2.png" width="96" height="96" alt="Donald · V8"></a><br>Donald · V8<br><sub><a href="images/karts/MRA/V8_D2.png">PNG</a> · <a href="images/karts/MRA/V8_D2.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V8_D3.png"><img src="images/thumbs/MRA_karts/V8_D3.png" width="96" height="96" alt="Daisy · V8"></a><br>Daisy · V8<br><sub><a href="images/karts/MRA/V8_D3.png">PNG</a> · <a href="images/karts/MRA/V8_D3.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/V8_D4.png"><img src="images/thumbs/MRA_karts/V8_D4.png" width="96" height="96" alt="Goofy · V8"></a><br>Goofy · V8<br><sub><a href="images/karts/MRA/V8_D4.png">PNG</a> · <a href="images/karts/MRA/V8_D4.gif">GIF</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MRA/Opponent_1.png"><img src="images/thumbs/MRA_karts/Opponent_1.png" width="96" height="96" alt="Opponent 1"></a><br>Opponent 1<br><sub><a href="images/karts/MRA/Opponent_1.png">PNG</a> · <a href="images/karts/MRA/Opponent_1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/Opponent_2.png"><img src="images/thumbs/MRA_karts/Opponent_2.png" width="96" height="96" alt="Opponent 2"></a><br>Opponent 2<br><sub><a href="images/karts/MRA/Opponent_2.png">PNG</a> · <a href="images/karts/MRA/Opponent_2.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MRA/Opponent_3.png"><img src="images/thumbs/MRA_karts/Opponent_3.png" width="96" height="96" alt="Opponent 3"></a><br>Opponent 3<br><sub><a href="images/karts/MRA/Opponent_3.png">PNG</a> · <a href="images/karts/MRA/Opponent_3.gif">GIF</a></sub></td>
+</tr>
+</table>
+<!-- /table -->
+
 ### Characters (sprites)
 
 The overworld characters are real hardware sprites. Each sheet lays the frames out in a grid with a common anchor, so they line up; the GIFs play the walk cycles. The side-view walks face left, and the game mirrors them for the other direction. The character sheets use the colours the game loads when you switch characters. The acorn is one of the 18 nuts you can trade with Chip ’n Dale in Treehouse Glade.
@@ -355,6 +432,25 @@ Course slots 0-20.
 </tr>
 <tr>
 <td align="center" valign="top"><a href="images/reconstructed/MSUSA/21_Secret_Track%21.png"><img src="images/thumbs/MSUSA_courses/21_Secret_Track%21.png" width="180" height="149" alt="Secret Track!"></a><br>Secret Track!<br><sub><a href="images/reconstructed/MSUSA/21_Secret_Track%21.png">PNG</a> · <a href="images/animated/MSUSA/21_Secret_Track%21.gif">GIF</a></sub></td>
+</tr>
+</table>
+<!-- /table -->
+
+### Racing cars
+
+Each sheet shows 24 headings. The car colour depends on the other racers. These previews keep the orange car from the Los Angeles sample and use each driver’s own palette. See [how the games draw the cars](docs/FORMAT.md#racing-vehicles).
+
+<!-- table:msusa-karts -->
+<table>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MSUSA/D0.png"><img src="images/thumbs/MSUSA_karts/D0.png" width="96" height="96" alt="Mickey"></a><br>Mickey<br><sub><a href="images/karts/MSUSA/D0.png">PNG</a> · <a href="images/karts/MSUSA/D0.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MSUSA/D1.png"><img src="images/thumbs/MSUSA_karts/D1.png" width="96" height="96" alt="Minnie"></a><br>Minnie<br><sub><a href="images/karts/MSUSA/D1.png">PNG</a> · <a href="images/karts/MSUSA/D1.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MSUSA/D2.png"><img src="images/thumbs/MSUSA_karts/D2.png" width="96" height="96" alt="Donald"></a><br>Donald<br><sub><a href="images/karts/MSUSA/D2.png">PNG</a> · <a href="images/karts/MSUSA/D2.gif">GIF</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/karts/MSUSA/D3.png"><img src="images/thumbs/MSUSA_karts/D3.png" width="96" height="96" alt="Daisy"></a><br>Daisy<br><sub><a href="images/karts/MSUSA/D3.png">PNG</a> · <a href="images/karts/MSUSA/D3.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MSUSA/D4.png"><img src="images/thumbs/MSUSA_karts/D4.png" width="96" height="96" alt="Goofy"></a><br>Goofy<br><sub><a href="images/karts/MSUSA/D4.png">PNG</a> · <a href="images/karts/MSUSA/D4.gif">GIF</a></sub></td>
+<td align="center" valign="top"><a href="images/karts/MSUSA/D5.png"><img src="images/thumbs/MSUSA_karts/D5.png" width="96" height="96" alt="Pete"></a><br>Pete<br><sub><a href="images/karts/MSUSA/D5.png">PNG</a> · <a href="images/karts/MSUSA/D5.gif">GIF</a></sub></td>
 </tr>
 </table>
 <!-- /table -->

@@ -80,6 +80,21 @@ See [Full-screen backgrounds](FORMAT.md#full-screen-backgrounds) for the data la
 | `c000..c3ff` | MSUSA | Four kart records (below) |
 | `ff9d` | MSUSA | High byte of the current kart record (`c0..c3`) |
 
+## Race drawing in both games
+
+Both games replace OAM during a frame. The DMA routine at `ff80` reads its source page from the immediate operand at `ff81`. A frame-boundary inspection can see the empty `c7` page instead of the racing objects. The second hook below captures the previous OAM contents **before** that replacement.
+
+| Function | MRA | MSUSA |
+| --- | --- | --- |
+| Race DMA call | `00:12f2` (page `c5`) | `00:0fba` (observed `cd`) |
+| Capture before replacement | `00:1202` | `00:0ed8` |
+| Vehicle draw | `00:0c2b` | `00:08aa` |
+| Queue tile transfer (D bank, HL source, BC destination, E tile count) | `00:1477` | `00:10e5` |
+| Write 8×16 objects in descending OAM order | `00:0f30` | `00:0c59` |
+| Prepare OBJ colours | `02:42d8` | `02:4367` |
+
+In both games the draw call reads heading at kart offset `14`, driver ID at `1a`, and object coordinates at `3b..3c`. Cached driver and vehicle frame pointers are at `43..44` and `4d..4e`. See [Racing vehicles](FORMAT.md#racing-vehicles) for the tables and tests.
+
 ## MSUSA kart records
 
 Each kart has a 256-byte record at `c000`, `c100`, `c200` or `c300`. Code sets `H` from `[ff9d]` and uses `L` as the field offset, which is why direct `c0xx` references are rare in the ROM. `01:44de` sets `ff9d = c0` and then calls `01:55dd`, `01:53aa` and `01:5117` for the player.
@@ -87,7 +102,7 @@ Each kart has a 256-byte record at `c000`, `c100`, `c200` or `c300`. Code sets `
 | Offset | Meaning |
 | --- | --- |
 | `00..05` | Position |
-| `0d` | Sprite / heading; flag bits at `33` and `34` add 8 |
+| `0d` | Earlier notes called this heading. The draw routine uses `14`. |
 | `28..29` | Probably vertical velocity |
 | `33`, `34` | Flags |
 | `7e`, `80` | Per-frame position deltas |
@@ -127,7 +142,7 @@ The games run at one main-loop pass per 70,224-cycle frame at 4,194,304 Hz (abou
 - **MSUSA "phantom hit":** a rare unexplained knockback in Time Trial, best known at the end of the fence at the Los Angeles lower-boardwalk U-turn (around map pixel 515,400). Scripted jumps and visible AI karts have been ruled out. The two remaining hypotheses are a wall push-out error when a contact probe lands inside a thin wall or on a 256-pixel seam, and stale records in `c100..c3ff` that are still collision-tested in Time Trial.
 - **MSUSA extra slots 21–24:** whether any normal mode loads them, and where slot 23's correct graphics come from.
 - **`ce60`:** which menu choice the setting routine at `09:5918` belongs to, and what else the flag changes.
-- **Runtime layers:** sprites, pickups, markers, Pluto-hole state, and runtime map edits are not yet traced.
+- **Runtime layers:** other racing objects, pickups, markers, Pluto-hole state and runtime map edits remain outside the vehicle trace.
 
 ## Research tools
 

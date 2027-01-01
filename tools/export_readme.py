@@ -43,8 +43,8 @@ def cell(name, src, set_name, links):
             f"{html.escape(name)}<br><sub>{files}</sub></td>")
 
 
-def table(cells):
-    rows = [cells[i:i+PER_ROW] for i in range(0, len(cells), PER_ROW)]
+def table(cells, columns=PER_ROW):
+    rows = [cells[i:i+columns] for i in range(0, len(cells), columns)]
     body = "\n".join("<tr>\n" + "\n".join(r) + "\n</tr>" for r in rows)
     return f"<table>\n{body}\n</table>"
 
@@ -157,7 +157,38 @@ def sprites():
     return cells
 
 
+def karts(game):
+    folder = IMG/"karts"/game
+    data = json.loads((folder/"manifest.json").read_text())
+    names = ("Mickey", "Minnie", "Donald", "Daisy", "Goofy", "Pete")
+    cells = []
+    for stem, entry in data["sheets"].items():
+        if entry["slot"]:
+            label = f'Opponent {entry["slot"]}'
+        else:
+            label = names[entry["driver"]]
+            if game == "MRA":
+                kind = ("Car", "Boat")[entry["mode"]]
+                number = entry["vehicle_id"] + 1
+                label += f" · {kind} {number}" if number <= 4 else " · V8"
+        sheet = folder/(stem+".png")
+        dst = THUMBS/(game+"_karts")/sheet.name
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        size = data["cell"]
+        with Image.open(sheet) as image:
+            frame = image.crop((5*size, 0, 6*size, size))
+            frame.resize((96, 96), Image.NEAREST).save(dst, optimize=True)
+        img = (f'<img src="{dst.relative_to(ROOT).as_posix()}" '
+               f'width="96" height="96" alt="{label}">')
+        files = link(sheet, "PNG")+" · "+link(folder/(stem+".gif"), "GIF")
+        cells.append(f'<td align="center" valign="top">{link(sheet, img)}<br>'
+                     f'{label}<br><sub>{files}</sub></td>')
+    return cells
+
+
 TABLES = {
+    "mra-karts": lambda: karts("MRA"),
+    "msusa-karts": lambda: karts("MSUSA"),
     "msusa-courses": lambda: courses("MSUSA"),
     "msusa-arenas": arenas,
     "msusa-us-map": lambda: screens("MSUSA_us_map"),
@@ -183,7 +214,8 @@ def main():
         i = text.index(start) + len(start)
         j = text.index(end, i)
         cells = build()
-        text = text[:i] + "\n" + table(cells) + "\n" + text[j:]
+        columns = {"mra-karts": 5, "msusa-karts": 3}.get(name, PER_ROW)
+        text = text[:i] + "\n" + table(cells, columns) + "\n" + text[j:]
         print(f"{name}: {len(cells)} maps")
     readme.write_bytes(text.encode("utf-8"))
 

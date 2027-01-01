@@ -17,6 +17,10 @@ python tools/export_screens.py
 python tools/animations.py
 python tools/export_animations.py
 
+# Racing cars and boats (both games)
+python tools/export_karts.py
+python tools/verify_karts.py
+
 # Terrain
 python tools/export_terrain.py
 
@@ -35,7 +39,9 @@ python tools/verify_terrain.py --game all
 python tools/verify_screens.py
 ```
 
-Verification reports are written to [`data/`](../data/). The verify scripts need [PyBoy](https://github.com/Baekalfen/PyBoy) (included in `requirements.txt`).
+Most verification reports are written to [`data/`](../data/). The verify scripts need [PyBoy](https://github.com/Baekalfen/PyBoy) (included in `requirements.txt`).
+
+`verify_karts.py` prints its results and needs only the ROMs. Run it with `--races` for the additional screen comparisons if you have the original local PyBoy samples `local/research/mra/race.state` (Round Table Trouble) and `local/research/msusa/race_la.state` (Los Angeles). These specific states are not distributed. Run the verifier with Python assertions enabled.
 
 `export_readme.py` rewrites only the tables between `<!-- table:NAME -->` and `<!-- /table -->` markers in the README; the text around them is edited by hand. `reconstruct_slot23.py --city-grid FILE` also writes a labelled City Arena grid, for picking the source cells of new slot 23 patches.
 
