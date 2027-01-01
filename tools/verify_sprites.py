@@ -1,7 +1,7 @@
 """Check export_sprites.py against the game running in PyBoy.
 
 1. Every exported sheet is re-rendered from the ROM and must match its
-   manifest hash.
+   manifest hash. GIF frames must match the same RGBA cells.
 2. The game's own OAM is compared with the ROM tables. Savestates are not part
    of the repository, so this step reads whatever local/research/mra/*.state
    files exist (town and Pluto scenes) and then walks Mickey in each direction
@@ -14,6 +14,7 @@ import hashlib
 import io
 import json
 import sys
+from PIL import ImageSequence
 from maps import ROOT, read_rom
 import export_sprites as sprites
 
@@ -23,31 +24,41 @@ from pyboy import PyBoy
 
 def table_frames(rom):
     frames=[]
-    for _, _, tables in sprites.SHEETS:
+    for stem, _, tables in sprites.SHEETS:
         for bank, address in tables:
-            frames.extend(sprites.read_table(rom, bank, address))
+            for frame in sprites.read_table(rom, bank, address):
+                frame["stem"]=stem
+                frames.append(frame)
     return frames
 
 
-def check_sheets(rom, palettes):
+def check_sheets(rom):
     manifest=json.loads((ROOT/"images/sprites/MRA/manifest.json").read_text())
     bad=0
-    for entry in manifest:
+    assert len(manifest)==len(sprites.SHEETS)
+    for entry, (stem, _, tables) in zip(manifest, sprites.SHEETS):
+        assert entry["name"]==stem.replace("_", " ")
+        palettes=sprites.read_palettes(rom, stem)
+        pair=sprites.character_pair(stem)
+        assert entry.get("palette_0_1")==(f"0x{pair:06x}" if pair else None)
         frames=[]
         seen=set()
-        for _, _, tables in [s for s in sprites.SHEETS
-                             if s[0].replace("_", " ")==entry["name"]]:
-            for bank, address in tables:
-                for frame in sprites.read_table(rom, bank, address):
-                    key=sprites.frame_key(rom, frame)
-                    if key not in seen:
-                        seen.add(key)
-                        frames.append(frame)
-        image, _, _=sprites.sheet(rom, palettes, frames)
+        for bank, address in tables:
+            for frame in sprites.read_table(rom, bank, address):
+                key=sprites.frame_key(rom, frame)
+                if key not in seen:
+                    seen.add(key)
+                    frames.append(frame)
+        image, cells, _=sprites.sheet(rom, palettes, frames)
         path=ROOT/"images/sprites/MRA"/entry["file"]
         ok=(len(frames)==len(entry["frames"])
             and hashlib.sha256(path.read_bytes()).hexdigest()==entry["sha256"]
             and image.tobytes()==sprites.Image.open(path).convert("RGBA").tobytes())
+        if "gif" in entry:
+            with sprites.Image.open(path.with_suffix(".gif")) as animation:
+                ok &= animation.n_frames==len(cells)
+                for cell, frame in zip(cells, ImageSequence.Iterator(animation)):
+                    ok &= frame.convert("RGBA").tobytes()==cell.tobytes()
         if not ok:
             bad+=1
             print("MISMATCH", entry["file"])
@@ -93,10 +104,10 @@ def match(rom, frames, state):
                 ok=False
                 break
         if ok:
+            expected=sprites.palette_bytes(rom, frame["stem"])
             for _, _, _, attr in sprites_:
                 p=attr&7
-                if palette[p*8:p*8+8]!=rom[sprites.PALETTE_AT+p*8:
-                                           sprites.PALETTE_AT+p*8+8]:
+                if palette[p*8:p*8+8]!=expected[p*8:p*8+8]:
                     return (frame, False)
             return (frame, True)
     return None
@@ -104,8 +115,7 @@ def match(rom, frames, state):
 
 def main():
     rom=read_rom("mra")
-    palettes=sprites.read_palettes(rom)
-    failures=check_sheets(rom, palettes)
+    failures=check_sheets(rom)
     states=sorted((ROOT/"local/research/mra").glob("*.state"))
     if not states:
         print("no savestates in local/research/mra: emulator check skipped")
@@ -134,6 +144,17 @@ def main():
     print(f"states: {len(hits)} distinct ROM frames seen in OAM; "
           f"no ROM match for: {', '.join(misses) or 'none'}")
     if walker:
+        # Replay the town fade-in from the saved WRAM code. Reading OBJ
+        # colours during the fade would disturb its auto-increment index.
+        for i, character in enumerate(sprites.CHARACTERS):
+            p.load_state(io.BytesIO(walker.read_bytes()))
+            p.memory[0xc12f]=0x80|i
+            p.register_file.PC=0xc20e
+            p.tick(24, False)
+            if live(p)[1]!=sprites.palette_bytes(rom, character):
+                print("fade palette mismatch:", character)
+                palette_bad+=1
+        print(f"town fade: checked {len(sprites.CHARACTERS)} character palettes")
         walked=set()
         p.load_state(walker.open("rb"))
         p.tick(10, False)

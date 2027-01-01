@@ -71,7 +71,7 @@ SCREENS=[
     (0x18, 0x4833, "File_Select", "three empty picture frames with name plates"),
     (0x18, 0x565e, "Name_Entry", "name entry"),
     (0x18, 0x664e, "Chip_'n'_Dale's_Treehouse", "treasure cave"),
-    (0x18, 0x7379, "Magica_De_Spell's_House", "Donald on a stage"),
+    (0x18, 0x7379, "Magica_De_Spell's_Home", "Magica De Spell with her crystal ball"),
     (0x19, 0x44b0, "Butch", "bulldog"),
     (0x19, 0x4be4, "Mickey's_Garage", "hallway with a shelf"),
     (0x19, 0x5d6c, "Letter", "blank letter"),

@@ -630,9 +630,9 @@
   },
   {
     "index": 38,
-    "name": "Magica De Spell's House",
-    "file": "38_Magica_De_Spell's_House.png",
-    "identification": "Donald on a stage",
+    "name": "Magica De Spell's Home",
+    "file": "38_Magica_De_Spell's_Home.png",
+    "identification": "Magica De Spell with her crystal ball",
     "loader": "18:7379",
     "width": 20,
     "height": 18,

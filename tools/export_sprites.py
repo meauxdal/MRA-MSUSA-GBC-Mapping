@@ -19,9 +19,9 @@ K is the number of entries before the zero padding that aligns the tile data
 to 16 bytes; the next record starts right after the tiles, padded likewise. A table with a single frame is
 a pose; the games keep several copies of the same pose in different banks.
 
-All characters share one set of eight OBJ palettes (BGR555, four colours each)
-at 6c:4200 (file offset 0x1b0200); the game copies it to 63:7900, 66:7700,
-67:7a00 and 69:7900 as well. The attribute's palette bits select from it.
+The town OBJ set supplies eight BGR555 palettes. The fade routine at
+63:4050 replaces slots 0 and 1 with the selected character's pair from
+79:7a00 + ([$c12f] & 0x7f) * 0x80. Use the first (unfaded) pair.
 
 Each sheet puts the frames in a grid with one common cell size and anchor, so
 frames line up. The tables are listed by hand (found with a scan for the layout
@@ -35,6 +35,7 @@ from PIL import Image
 from maps import ROOT, read_rom
 
 PALETTE_AT = 0x1b0200
+CHARACTERS = ("Pete", "Mickey", "Daisy", "Donald", "Pluto", "Goofy", "Minnie")
 COLUMNS = 10
 
 # (file stem, description, [(bank, address)...], single-frame poses?)
@@ -72,21 +73,21 @@ SHEETS = [
     ("Minnie_Poses", "Minnie standing poses",
      [(0x76, 0x7b00), (0x77, 0x7200), (0x77, 0x7600),
       (0x77, 0x7900), (0x77, 0x7d00), (0x79, 0x6900)]),
-    ("Pluto_Anim_1", "Pluto animation", [(0x72, 0x6100)]),
-    ("Pluto_Anim_2", "Pluto animation", [(0x73, 0x6b00)]),
-    ("Pluto_Anim_3", "Pluto animation", [(0x74, 0x7000)]),
-    ("Pluto_Anim_4", "Pluto lying down", [(0x75, 0x6400)]),
-    ("Pluto_Anim_5", "Pluto animation", [(0x78, 0x6a00)]),
-    ("Pluto_Anim_6", "Pluto animation", [(0x79, 0x4000)]),
-    ("Pluto_Anim_7", "Pluto animation (red palette)", [(0x79, 0x5800)]),
+    ("Pluto_Run_Front", "Pluto running toward the camera", [(0x72, 0x6100)]),
+    ("Pluto_Run_Back", "Pluto running away", [(0x73, 0x6b00)]),
+    ("Pluto_Rear_View", "Pluto rear view", [(0x74, 0x7000)]),
+    ("Pluto_Run_Side", "Pluto running sideways", [(0x75, 0x6400)]),
+    ("Pluto_Head_Down_Front", "Pluto head down, front view", [(0x78, 0x6a00)]),
+    ("Pluto_Head_Down_Side", "Pluto head down, side view", [(0x79, 0x4000)]),
+    ("Pluto_Tail_Wag", "Pluto wagging his tail", [(0x79, 0x5800)]),
     ("Pluto_Poses", "Pluto standing poses",
      [(0x70, 0x7b00), (0x71, 0x7200), (0x71, 0x7500),
       (0x71, 0x7800), (0x71, 0x7b00), (0x72, 0x7200)]),
-    ("Item_Burger", "small food item", [(0x6c, 0x7100)]),
-    ("Item_Blue", "small blue item", [(0x6c, 0x7600)]),
-    ("Item_Pink", "small pink item", [(0x6c, 0x7b00)]),
-    ("Money", "banknote", [(0x6d, 0x4000)]),
-    ("Train", "toy train", [(0x7f, 0x6b00)]),
+    ("Nuts", "Acorn traded with Chip and Dale", [(0x6c, 0x7100)]),
+    ("Railroad_Penny", "Railroad Penny for train tickets", [(0x6c, 0x7600)]),
+    ("Railroad_Penny_Outline", "Railroad Penny outline", [(0x6c, 0x7b00)]),
+    ("Disney_Dollar", "Disney Dollar banknote", [(0x6d, 0x4000)]),
+    ("Casey_Jr", "Casey Jr. train", [(0x7f, 0x6b00)]),
 ]
 # Same animation stored again elsewhere; listed so the manifest can say so.
 COPIES = {(0x6c, 0x7100): [(0x79, 0x7000), (0x79, 0x7500)]}
@@ -96,11 +97,25 @@ def bank_at(bank, address):
     return bank*0x4000+address-0x4000
 
 
-def read_palettes(rom):
+def character_pair(stem):
+    character=stem.split("_")[0]
+    if character in CHARACTERS:
+        return bank_at(0x79, 0x7a00+CHARACTERS.index(character)*0x80)
+    return None
+
+
+def palette_bytes(rom, stem):
+    base=rom[PALETTE_AT:PALETTE_AT+64]
+    pair=character_pair(stem)
+    return rom[pair:pair+16]+base[16:] if pair is not None else base
+
+
+def read_palettes(rom, stem):
+    raw=palette_bytes(rom, stem)
     palettes=[]
     for p in range(8):
-        palettes.append([tuple(((rom[PALETTE_AT+p*8+c*2]
-                                 |rom[PALETTE_AT+p*8+c*2+1]<<8)>>shift&31)<<3
+        palettes.append([tuple(((raw[p*8+c*2]
+                                 |raw[p*8+c*2+1]<<8)>>shift&31)<<3
                                for shift in (0, 5, 10))
                          for c in range(4)])
     return palettes
@@ -180,21 +195,19 @@ def sheet(rom, palettes, frames):
 
 
 def gif(cells, path):
+    # Reserve index zero for transparency in every frame, even when a
+    # highlight appears in only part of the animation.
+    colors=sorted({pixel for cell in cells for pixel in cell.get_flattened_data() if pixel[3]})
+    indices={color:i for i, color in enumerate(colors, 1)}
+    palette=[0, 0, 0]+[v for color in colors for v in color[:3]]
     frames=[]
     for cell in cells:
-        background=Image.new("RGBA", cell.size, (255, 0, 255, 255))
-        background.alpha_composite(cell)
-        frames.append(background.convert("RGB").quantize(
-            colors=64, method=Image.Quantize.MEDIANCUT, dither=Image.Dither.NONE))
-    # Magenta is the key colour: find its index per frame and mark it clear.
-    key=None
-    for f in frames:
-        palette=f.getpalette()
-        for i in range(len(palette)//3):
-            if palette[i*3:i*3+3]==[255, 0, 255]:
-                key=i
+        frame=Image.new("P", cell.size)
+        frame.putpalette(palette)
+        frame.putdata([indices.get(pixel, 0) for pixel in cell.get_flattened_data()])
+        frames.append(frame)
     frames[0].save(path, save_all=True, append_images=frames[1:], loop=0,
-                   duration=100, transparency=key, disposal=2)
+                   duration=100, transparency=0, disposal=2, optimize=False)
 
 
 def main():
@@ -203,11 +216,11 @@ def main():
     parser.add_argument("--output", type=Path, default=ROOT/"images/sprites")
     args=parser.parse_args()
     rom=read_rom("mra", args.rom_dir)
-    palettes=read_palettes(rom)
     dest=args.output/"MRA"
     dest.mkdir(parents=True, exist_ok=True)
     manifest=[]
     for n, (stem, name, tables) in enumerate(SHEETS, 1):
+        palettes=read_palettes(rom, stem)
         frames, seen=[], {}
         for bank, address in tables:
             for frame in read_table(rom, bank, address):
@@ -231,6 +244,9 @@ def main():
                                 header=list(f["header"]), record="0x%06x"%f["record"],
                                 tiles="0x%06x"%f["data"], pieces=len(f["entries"]),
                                 also_at=f["also_at"]) for f in frames])
+        pair=character_pair(stem)
+        if pair is not None:
+            entry["palette_0_1"]=f"0x{pair:06x}"
         if len(tables)==1 and len(frames)>1:
             entry["gif"]=file.replace(".png", ".gif")
             gif(cells, dest/entry["gif"])

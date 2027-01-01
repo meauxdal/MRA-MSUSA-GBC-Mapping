@@ -183,9 +183,9 @@ The overworld characters are hardware sprites in 8x16 mode. Their frames are sto
 - A record is two header bytes (purpose unknown), the tile data pointer (same bank, 16-byte aligned), then one `dy, dx, attr` triple per sprite, zero-padded up to the tile data. `dy` and `dx` are signed offsets from the frame's anchor point; `attr` is the OAM attribute byte (bit 3 VRAM bank 1, bits 0-2 palette, bits 5 and 6 flips).
 - Sprite *i* uses tiles 2*i* and 2*i*+1 of the frame's tile data (2bpp, 32 bytes per sprite). The next record starts right after the tiles, padded to 16 bytes.
 - A table with one frame is a standing pose. The same poses and some animations are repeated in several banks.
-- All characters share eight OBJ palettes (BGR555) at `6c:4200`, copied to the town map banks at `63:7900`, `66:7700`, `67:7a00` and `69:7900`.
+- Town OBJ palettes 2-7 come from the BGR555 set at `6c:4200`, also present at `63:7900`, `66:7700`, `67:7a00` and `69:7900`. The fade code at `63:4050` selects palettes 0 and 1 from `79:7a00 + ([$c12f] & 0x7f) * 0x80`. IDs 0-6 are Pete, Mickey, Daisy, Donald, Pluto, Goofy and Minnie. Each block holds eight fade steps. The manifest records the first 16 bytes' location as `palette_0_1`. The train uses the base set (the same pair as Mickey).
 
-The exporter lists 36 tables found with a scan for this layout: 21 walk cycles of 20 frames (Mickey, Pete, Daisy, Donald, Goofy and Minnie, each front, side and back), seven Pluto animations, items, money, a train and six sets of standing poses. The doghouse Pluto (`94:5860`), Clarabelle (`94:6ec0`), the save-screen Goofy portrait, the glove cursor and the world-map sprites use other loaders and are not covered. The racing karts are not sprites in either game.
+The exporter lists 36 sheets from tables found with a scan for this layout: 18 walk cycles of 20 frames (Mickey, Pete, Daisy, Donald, Goofy and Minnie, each front, side and back), seven Pluto animations, an acorn, a Railroad Penny and its outline, a Disney Dollar, Casey Jr. and six sets of standing poses. The doghouse Pluto (`94:5860`), Clarabelle (`94:6ec0`), the save-screen Goofy portrait, the glove cursor and the world-map sprites use other loaders and are not covered. The racing karts are not sprites in either game.
 
 ## Verification
 
@@ -200,7 +200,7 @@ The exporter lists 36 tables found with a scan for this layout: 21 walk cycles o
 | `verify_terrain.py` | Sampled comparison against the original point lookup (see [Terrain](#terrain)). | 43/43; `data/terrain_verification_*.json` |
 | `verify_screens.py` | Runs each original full-screen loader and compares the tile map (VRAM `9800`, or WRAM bank 2 for the US map, markers included), every tile the screen uses, and the palette in the `cc40` fade buffer. The US map palette is checked statically against the code at `09:6786`. | 30/30 exact; `data/screen_verification.json` |
 | `verify_dig.py` | Replays a Pluto hole entry from a local save state, forces each stage index and compares the WRAM metatile grid, the faded palette buffer and hardware palettes 4-7, and every BG tile in VRAM (animated groups against their `f7` frames). | 28/28; `data/dig_verification.json` |
-| `verify_sprites.py` | Re-renders every sprite sheet and compares it with the manifest, then matches the game's live OAM, VRAM tile bytes and OBJ palettes against the ROM tables from local save states and a scripted walk. | 36/36 sheets; 61 distinct frames seen walking, no palette mismatches |
+| `verify_sprites.py` | Re-renders every sprite sheet and compares it with the manifest, then matches the game's live OAM, VRAM tile bytes and OBJ palettes against the ROM tables from local save states and a scripted walk. | 36/36 sheets and 30 GIFs, 7 character palette pairs checked by replaying the town fade, 61 distinct frames seen walking, no palette mismatches |
 
 These checks confirm that the source data is decoded correctly. They do not show that every pixel can be reached by the gameplay camera, and they cover background layers only: sprites, pickups, opponents, some start/finish markers, state-dependent scenery and runtime map edits are outside their scope.
 
