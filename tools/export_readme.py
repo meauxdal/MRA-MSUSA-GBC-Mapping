@@ -100,7 +100,10 @@ def arenas():
         raw = folder/e["file"]
         rec = e.get("reconstruction")
         src, links = raw, [("PNG", raw)]
-        if rec:    # the raw render stays the default; the guess is a link
+        if e["index"] == 23:
+            links.append(("Desert Reconstruction", folder/"23_Desert_Arena.png"))
+            links.append(("City Reconstruction", folder/rec["filename"]))
+        elif rec:
             links.append(("Reconstruction", folder/rec["filename"]))
         cells.append(cell(f"{e['index']}: {name}", src, "MSUSA_arenas",
                           links))

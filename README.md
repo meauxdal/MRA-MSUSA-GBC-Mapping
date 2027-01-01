@@ -488,14 +488,14 @@ Each sheet shows 24 headings. The car colour depends on the other racers. These 
 
 Previously unseen course data for slots 21-24. They appear to be for a multiplayer mode. 
 
-Slot 23 renders with scrambled graphics. The [desert reconstruction](images/reconstructed/MSUSA_extras/23_Desert_Arena.png) uses Grand Canyon tiles, including the cacti seen in the Battle 2 printer preview. The earlier city reconstruction is linked beneath the image. Both are estimates.
+Slot 23 renders with scrambled graphics. The desert reconstruction uses Grand Canyon tiles, including the cacti seen in the Battle 2 printer preview. Both the desert and city reconstructions are estimates.
 
 <!-- table:msusa-arenas -->
 <table>
 <tr>
 <td align="center" valign="top"><a href="images/reconstructed/MSUSA_extras/21_Walled_Garden.png"><img src="images/thumbs/MSUSA_arenas/21_Walled_Garden.png" width="180" height="102" alt="21: Walled garden"></a><br>21: Walled garden<br><sub><a href="images/reconstructed/MSUSA_extras/21_Walled_Garden.png">PNG</a></sub></td>
 <td align="center" valign="top"><a href="images/reconstructed/MSUSA_extras/22_Log_Arena.png"><img src="images/thumbs/MSUSA_arenas/22_Log_Arena.png" width="180" height="152" alt="22: Log arena"></a><br>22: Log arena<br><sub><a href="images/reconstructed/MSUSA_extras/22_Log_Arena.png">PNG</a></sub></td>
-<td align="center" valign="top"><a href="images/reconstructed/MSUSA_extras/23_Unresolved_Graphics.png"><img src="images/thumbs/MSUSA_arenas/23_Unresolved_Graphics.png" width="180" height="128" alt="23: Unfinished arena"></a><br>23: Unfinished arena<br><sub><a href="images/reconstructed/MSUSA_extras/23_Unresolved_Graphics.png">PNG</a> · <a href="images/reconstructed/MSUSA_extras/23_Unfinished_Arena.png">Reconstruction</a></sub></td>
+<td align="center" valign="top"><a href="images/reconstructed/MSUSA_extras/23_Unresolved_Graphics.png"><img src="images/thumbs/MSUSA_arenas/23_Unresolved_Graphics.png" width="180" height="128" alt="23: Unfinished arena"></a><br>23: Unfinished arena<br><sub><a href="images/reconstructed/MSUSA_extras/23_Unresolved_Graphics.png">PNG</a> · <a href="images/reconstructed/MSUSA_extras/23_Desert_Arena.png">Desert Reconstruction</a> · <a href="images/reconstructed/MSUSA_extras/23_Unfinished_Arena.png">City Reconstruction</a></sub></td>
 <td align="center" valign="top"><a href="images/reconstructed/MSUSA_extras/24_City_Arena.png"><img src="images/thumbs/MSUSA_arenas/24_City_Arena.png" width="180" height="121" alt="24: City arena"></a><br>24: City arena<br><sub><a href="images/reconstructed/MSUSA_extras/24_City_Arena.png">PNG</a></sub></td>
 </tr>
 </table>
