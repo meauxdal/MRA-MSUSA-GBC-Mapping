@@ -1,9 +1,9 @@
 """Reconstruct MSUSA extra slot 23 as a conjectural "unfinished arena".
 
-Slot 23's own graphics render as scrambled terrain. Its cell grid and terrain
-codes look like an early version of the City Arena (slot 24) with a different
-layout, so this tool redraws it with the City Arena's metatiles and graphics.
-The result is a conjecture, not a ROM recovery. The steps are:
+Slot 23's own graphics render as scrambled terrain. Use --desert to redraw
+its cell grid with Grand Canyon scenery. The default preserves the earlier
+City Arena (slot 24) interpretation for comparison.
+Both are conjectural. The city reconstruction uses three steps:
 
   1. solve:  map each slot 23 cell ID to a City Arena ID with the same terrain
              template, choosing among candidates by how well neighbours join.
@@ -144,15 +144,15 @@ PATCHES += [(8, 17, 696), (8, 18, 698), (9, 15, 696), (9, 16, 692),
 OOB_FROM, OOB_TO = 662, 1024
 
 
-class City:
-    """City Arena metatiles, graphics and neighbour statistics."""
+class Tileset:
+    """Course metatiles, graphics and neighbour statistics."""
 
-    def __init__(self, c24, rom):
+    def __init__(self, course, rom):
         self.rom = rom
-        self.bank = c24.metatile_bank
-        self.gfx, _ = c24.graphics()
-        self.colors = c24.palette()
-        self.grid = cell_ids(c24).astype(int)
+        self.bank = course.metatile_bank
+        self.gfx, _ = course.graphics()
+        self.colors = course.palette()
+        self.grid = cell_ids(course).astype(int)
         self.h = collections.Counter()
         self.v = collections.Counter()
         rows, cols = self.grid.shape
@@ -175,8 +175,8 @@ class City:
                    for sx in range(4) for sy in range(4))
 
     def pairs(self, n):
-        return bytes(b for sy in range(4) for sx in range(4)
-                     for b in self.rom[self._addr(n, sx, sy):][:2])
+        return b"".join(self.rom[p:p+2] for sy in range(4) for sx in range(4)
+                        for p in [self._addr(n, sx, sy)])
 
     def img(self, n):
         if n not in self._img:
@@ -331,6 +331,41 @@ def patch(M, city):
     return M
 
 
+def desert_grid(c23, canyon):
+    """Use terrain to identify road edges, then repair joins by cell ID."""
+    source = cell_ids(c23)
+    # The eight diagonal edges, bare sand and road cover all terrain shapes.
+    def shape(course, n):
+        return (template(course, int(n)) & 63).tobytes()
+
+    donors = {shape(canyon, n): n for n in
+              (0, 2, 4, 6, 0x10, 0x12, 0x14, 0x16, 0x68, 0x6a)}
+    mapping = {n: donors[shape(c23, n)] for n in np.unique(source)}
+    # The terrain marks parts of the outer shoulders as road. Follow the
+    # repeated diagonals instead, including the narrow ridge at the top.
+    overrides = {
+        0x68: (0x22, 0x24, 0xf0, 0xf2, 0xf4, 0xf6),
+        0x14: (0x50, 0x104), 0x16: (0x52, 0x106, 0x112),
+        0x10: (0x54, 0x108, 0x11c), 0x12: (0x56, 0x10a),
+        0x06: (0x142,),
+    }
+    for donor, ids in overrides.items():
+        mapping.update(dict.fromkeys(ids, donor))
+    # Small rocks and scrub retain their Grand Canyon IDs.
+    for n in (0x70, 0x76, 0x78, 0x7a):
+        mapping[n] = n
+    grid = np.vectorize(mapping.get)(source)
+    # The 2x3 blocks repeat in the same order as the Grand Canyon atlas,
+    # starting at 0x80 instead of 0xb0. The first type crosses a road edge.
+    for y, x in np.argwhere(source == 0x80):
+        grid[y:y+3, x:x+2] = [[0xb0, 0xb2], [0xc0, 0xc2], [0xd0, 0xd2]]
+    for y, x in np.argwhere(source == 0x84):
+        grid[y:y+3, x:x+2] = [[0xb4, 0xb6], [0xc4, 0xc6], [0xd0, 0xd6]]
+    for y, x in np.argwhere(source == 0x88):
+        grid[y:y+3, x:x+2] = [[0xb8, 0xba], [0xc8, 0xca], [0xd8, 0xda]]
+    return grid
+
+
 def labelled(im, rows, cols, scale=2):
     """Scale up and draw the cell grid with row,col labels."""
     im = im.resize((im.width*scale, im.height*scale), Image.NEAREST)
@@ -356,39 +391,48 @@ def main():
                         help="also write grid, labelled and overlay images")
     parser.add_argument("--city-grid", type=Path, metavar="FILE",
                         help="also write a labelled City Arena grid PNG")
+    parser.add_argument("--desert", action="store_true",
+                        help="write a separate Grand Canyon reconstruction")
     args = parser.parse_args()
     entry = json.loads((ROOT/"data/msusa_extras.json").read_text())["23"]
     rom = read_rom("msusa", args.rom_dir)
     cs = {c.index: c for c in courses("msusa", rom, include_extras=True)}
     c23, c24 = cs[23], cs[24]
-    city = City(c24, rom)
+    city = Tileset(c24, rom)
     if args.city_grid:
         args.city_grid.parent.mkdir(parents=True, exist_ok=True)
         labelled(city.render(city.grid), *city.grid.shape).save(args.city_grid)
 
-    # Road-coded cells: any pixel with terrain code 0.
     codes = terrain_map(c23)
     rows, cols = cell_ids(c23).shape
-    road = (codes.reshape(rows, 32, cols, 32) == 0).any(axis=(1, 3))
-
-    M = patch(quilt(solve(c23, c24, city), road, city), city)
-    im = city.render(M)
+    if args.desert:
+        canyon = cs[3]
+        M = desert_grid(c23, canyon)
+        im = Tileset(canyon, rom).render(M)
+        filename = "23_Desert_Arena.png"
+        prefix = "slot23_desert"
+    else:
+        # Road-coded cells: any pixel with terrain code 0.
+        road = (codes.reshape(rows, 32, cols, 32) == 0).any(axis=(1, 3))
+        M = patch(quilt(solve(c23, c24, city), road, city), city)
+        im = city.render(M)
+        filename = entry["reconstruction"]["filename"]
+        prefix = "slot23"
     args.output.mkdir(parents=True, exist_ok=True)
-    out = args.output/entry["reconstruction"]["filename"]
+    out = args.output/filename
     im.save(out)
-    print(f"msusa:23 {im.width}x{im.height} {out.name} "
-          f"({len(PATCHES)} patches)")
+    print(f"msusa:23 {im.width}x{im.height} {out.name} (conjectural)")
 
     if args.debug:
         args.debug.mkdir(parents=True, exist_ok=True)
-        np.save(args.debug/"slot23_cells.npy", M)
-        labelled(im, rows, cols).save(args.debug/"slot23_grid.png")
+        np.save(args.debug/f"{prefix}_cells.npy", M)
+        labelled(im, rows, cols).save(args.debug/f"{prefix}_grid.png")
         edge = np.zeros_like(codes, bool)
         edge[:, 1:] |= codes[:, 1:] != codes[:, :-1]
         edge[1:, :] |= codes[1:, :] != codes[:-1, :]
         a = np.array(im)
         a[edge] = (255, 32, 160)
-        Image.fromarray(a).save(args.debug/"slot23_terrain_overlay.png")
+        Image.fromarray(a).save(args.debug/f"{prefix}_terrain_overlay.png")
 
 
 if __name__ == "__main__":

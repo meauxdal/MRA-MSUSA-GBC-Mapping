@@ -461,7 +461,7 @@ Each sheet shows 24 headings. The car colour depends on the other racers. These 
 
 Previously unseen course data for slots 21-24. They appear to be for a multiplayer mode. 
 
-23 is scrambled. A reconstruction is linked beneath the image for a general idea of what it may have looked like.
+Slot 23 renders with scrambled graphics. The [desert reconstruction](images/reconstructed/MSUSA_extras/23_Desert_Arena.png) uses Grand Canyon tiles, including the cacti seen in the Battle 2 printer preview. The earlier city reconstruction is linked beneath the image. Both are estimates.
 
 <!-- table:msusa-arenas -->
 <table>

@@ -10,6 +10,7 @@ python tools/trace_animations.py
 python tools/export_maps.py
 python tools/export_maps.py --extras
 python tools/reconstruct_slot23.py
+python tools/reconstruct_slot23.py --desert
 python tools/export_hubs.py
 python tools/export_screens.py
 
