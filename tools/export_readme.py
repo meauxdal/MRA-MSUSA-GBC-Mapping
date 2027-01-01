@@ -176,7 +176,10 @@ def karts(game):
         dst.parent.mkdir(parents=True, exist_ok=True)
         size = data["cell"]
         with Image.open(sheet) as image:
-            frame = image.crop((5*size, 0, 6*size, size))
+            # Heading zero faces away. Half a turn faces the viewer.
+            row, col = divmod(len(entry["records"])//2, data["columns"])
+            x, y = col*size, row*size
+            frame = image.crop((x, y, x+size, y+size))
             frame.resize((96, 96), Image.NEAREST).save(dst, optimize=True)
         img = (f'<img src="{dst.relative_to(ROOT).as_posix()}" '
                f'width="96" height="96" alt="{label}">')
