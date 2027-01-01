@@ -223,6 +223,7 @@ TABLES = {
     "msusa-terrain": lambda: terrain("MSUSA"),
     "mra-courses": lambda: courses("MRA"),
     "mra-overworld": hubs,
+    "mra-printer": lambda: screens("MRA_printer"),
     "mra-worlds": lambda: screens("MRA_worlds"),
     "mra-dig": dig,
     "mra-cutscenes": lambda: screens("MRA_cutscenes"),

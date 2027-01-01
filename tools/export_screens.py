@@ -1,4 +1,4 @@
-"""Export MRA world maps, MSUSA course cards, US map and Battle printer pictures.
+"""Export MRA world maps, MSUSA course cards and US map, and both printer galleries.
 
 Everything is decoded from the user's ROMs; see docs/FORMAT.md for addresses.
 For backgrounds the game copies 256 raw tiles per VRAM bank (00:1f82 in MRA, 00:1baa in
@@ -202,22 +202,67 @@ def us_map(rom, progress):
 
 US_MAPS=[(0, "Start"), (19, "Complete")]  # (ce5e, label)
 
-def battle_pictures(rom):
-    """FE:4CEF streams 360 consecutive tiles per picture, inverting both planes."""
-    shades=[(v, v, v) for v in (0, 107, 165, 239)]
-    # Address tiles 256..359 through the renderer's second graphics block.
-    pairs=bytes(b for i in range(360) for b in (i & 255, (i >> 8) << 3))
-    for number, index in enumerate(range(52, 56), 1):
+# The printer uses 20 tiles per row. MRA stores the two planes in print
+# order, while Speedway complements both planes before transmission.
+def printer_image(raw, rows, invert=False):
+    shades=[(v,)*3 for v in (239, 165, 107, 0)]
+    if invert:
+        shades.reverse()
+    # Use the renderer's second block to address tiles 256..359.
+    pairs=bytes(b for i in range(20*rows) for b in (i & 255, (i >> 8) << 3))
+    return render_tiles(20, rows, pairs, [raw[:4096], raw[4096:]], shades)
+
+MRA_PRINTS=["Racing Adventure Logo", "Mickey", "Minnie", "Daisy", "Donald",
+            "Goofy", "Pluto", "Butch", "Pete", "Pete's Mansion", "Welcome",
+            "Mickey's Garage"]
+
+def mra_pictures(rom):
+    for index, name in enumerate(MRA_PRINTS):
+        pointer=le16(rom, offset(0xe8, 0x73cf)+2*index)
+        blocks=[]
+        sources=[]
+        while pointer:
+            record=offset(0xe8, pointer)
+            rows=rom[record]
+            bank=rom[record+3]
+            address=le16(rom, record+4)
+            if len(blocks)>=2 or rows not in (14, 18):
+                raise ValueError(f"Unexpected printer block for {name}")
+            sources.append(f"0x{offset(bank, address):06x}")
+            blocks.append(printer_image(copy_tiles(rom, bank, address, 20*rows), rows))
+            pointer=le16(rom, record+7) if rom[record+6] else 0
+        image=Image.new("RGB", (160, sum(block.height for block in blocks)))
+        y=0
+        for block in blocks:
+            image.paste(block, (0, y))
+            y+=block.height
+        yield dict(index=index, name=name, file=f"{index:02d}_{name.replace(' ', '_')}.png",
+                   loader="e8:722f", width=20, height=image.height//8, graphics=sources), image
+
+# The printed Texas and Nebraska captions are in the opposite order to CARDS.
+MSUSA_PRINTS=CARDS[:10]+["Texas", "Nebraska"]+CARDS[12:]+[
+    "Mickey", "Donald", "Daisy", "Minnie", "Goofy", "Pete", "Group",
+    "Driving School Pass"]
+ALT_PRINTS=[(58, "Golfküste", 12), (59, "Golfe du Mexique", 12), (60, "Louisiane", 13)]
+
+def msusa_pictures(rom, alternates=False):
+    pictures=[(i, name, None) for i, name in enumerate(MSUSA_PRINTS, 9)]
+    pictures.extend((51+n, f"Battle {n}", None) for n in range(1, 5))
+    for index, name, base in (ALT_PRINTS if alternates else pictures):
         record=offset(0xff, 0x490c)+12*index
         bank=rom[record+2]
         address=le16(rom, record)
-        if rom[record+4:record+6] != bytes([20, 18]):
-            raise ValueError(f"Unexpected Battle {number} dimensions")
-        raw=copy_tiles(rom, bank, address, 360)
-        image=render_tiles(20, 18, pairs, [raw[:4096], raw[4096:]], shades)
-        entry=dict(index=index, name=f"Battle {number}", file=f"Battle_{number}.png",
+        if rom[record+3:record+6] != bytes([1, 20, 18]):
+            raise ValueError(f"Unexpected printer record for {name}")
+        image=printer_image(copy_tiles(rom, bank, address, 360), 18, invert=True)
+        stem=name.replace(" ", "_").replace(".", "").replace("ü", "ue")
+        if index not in range(52, 56):
+            stem=f"{index:02d}_{stem}"
+        entry=dict(index=index, name=name, file=stem+".png",
                    loader="fe:4cef", width=20, height=18,
                    graphics=f"0x{offset(bank, address):06x}")
+        if base is not None:
+            entry["replaces"]=CARDS[base]
         yield entry, image
 
 def save(parts, rom, dest, entry):
@@ -239,10 +284,15 @@ def main():
     rom=read_rom("mra", args.rom_dir)
     groups["MRA_worlds"]=[save(parts, rom, args.output/"MRA_worlds", e)
                           for e, parts in mra_worlds(rom)]
+    groups["MRA_printer"]=[save_image(image, args.output/"MRA_printer", e)
+                           for e, image in mra_pictures(rom)]
     rom=read_rom("msusa", args.rom_dir)
     groups["MSUSA_printer"]=[
         save_image(image, args.output/"MSUSA_printer", e)
-        for e, image in battle_pictures(rom)]
+        for e, image in msusa_pictures(rom)]
+    groups["MSUSA_printer/alt_language"]=[
+        save_image(image, args.output/"MSUSA_printer/alt_language", e)
+        for e, image in msusa_pictures(rom, alternates=True)]
     groups["MSUSA_cards"]=[save(parts, rom, args.output/"MSUSA_cards", e)
                            for e, parts in msusa_cards(rom)]
     groups["MSUSA_cards/alt_language"]=[

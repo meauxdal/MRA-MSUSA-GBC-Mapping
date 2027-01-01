@@ -4,7 +4,10 @@ Each loader is called in isolation; afterwards the BG palette RAM, the VRAM
 tiles the screen uses and its tile map (VRAM 9800, or the WRAM planes for the
 scrolling US map) must match the ROM decode byte for byte.
 """
+import hashlib
 import json
+import numpy as np
+from PIL import Image
 from emulator import Machine
 from maps import ROOT, read_rom
 import export_screens as screens
@@ -105,7 +108,47 @@ def check_lower(machine, rom, parts):
     print(f"{'ok  ' if ok else 'FAIL'} {result['name']}", flush=True)
     return result
 
+def check_prints():
+    """Repack every exported PNG into 2bpp and check contiguous ROM ranges."""
+    for game in ("mra", "msusa"):
+        rom=read_rom(game)
+        folder=ROOT/"images/screens"/(game.upper()+"_printer")
+        entries=json.loads((folder/"manifest.json").read_text())
+        if game=="mra":
+            # Physical order, including both sections of the Welcome poster.
+            order=[9, 0, 7, 10, 5, 3, 6, 4, 1, 2, 8, 11]
+            addresses={i: 0x3a4000+5760*n+(4480 if n>3 else 0)
+                       for n, i in enumerate(order)}
+            levels=[239, 165, 107, 0]
+        else:
+            addresses={i: start+5760*(i-first)
+                       for first, last, start in [(9, 36, 0x3a2020), (52, 55, 0x3cc810),
+                                                  (58, 60, 0x3d23d0)]
+                       for i in range(first, last+1)}
+            levels=[0, 107, 165, 239]
+            for entry in json.loads((folder/"alt_language/manifest.json").read_text()):
+                entry["file"]="alt_language/"+entry["file"]
+                entries.append(entry)
+        assert sorted(e["index"] for e in entries)==sorted(addresses)
+        for e in entries:
+            path=folder/e["file"]
+            assert hashlib.sha256(path.read_bytes()).hexdigest()==e["sha256"], path
+            with Image.open(path) as image:
+                assert image.size==(160, 256 if game=="mra" and e["index"]==10 else 144)
+                rgb=np.asarray(image.convert("RGB"))
+            pixels=np.full(rgb.shape[:2], 255, dtype=np.uint8)
+            for value, shade in enumerate(levels):
+                pixels[(rgb==shade).all(axis=2)]=value
+            assert pixels.max()<4, path
+            tiles=pixels.reshape(-1, 8, 20, 8).transpose(0, 2, 1, 3)
+            planes=np.stack((tiles&1, tiles>>1), axis=-2)
+            raw=np.packbits(planes, axis=-1).tobytes()
+            at=addresses[e["index"]]
+            assert raw==rom[at:at+len(raw)], path
+        print(f"{game}: {len(entries)} printer PNGs match ROM bytes")
+
 def main():
+    check_prints()
     results=[]
     rom=read_rom("mra")
     machine=Machine("mra")

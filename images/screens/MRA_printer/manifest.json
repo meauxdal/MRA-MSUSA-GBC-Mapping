@@ -1,0 +1,147 @@
+[
+  {
+    "index": 0,
+    "name": "Racing Adventure Logo",
+    "file": "00_Racing_Adventure_Logo.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3a5680"
+    ],
+    "sha256": "14f1cdfba9dc01a70bd5b07e86b969eca0b7db6cd31537da066f9c40b221553f"
+  },
+  {
+    "index": 1,
+    "name": "Mickey",
+    "file": "01_Mickey.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3b0580"
+    ],
+    "sha256": "425fae370d233a219c81c7154328d2f8e8dc0e0de413fb1181114072ae9e2d67"
+  },
+  {
+    "index": 2,
+    "name": "Minnie",
+    "file": "02_Minnie.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3b1c00"
+    ],
+    "sha256": "0e260612be20e53cd0c5d12678b1c28a7ec3a0494d57371e3cb3df14b90257ab"
+  },
+  {
+    "index": 3,
+    "name": "Daisy",
+    "file": "03_Daisy.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3ac200"
+    ],
+    "sha256": "986dbf9bbae6d0f5d32702844cfe9964e1f1ee7a21649ca62eeacff1c0b57e05"
+  },
+  {
+    "index": 4,
+    "name": "Donald",
+    "file": "04_Donald.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3aef00"
+    ],
+    "sha256": "6cce4e276422f0b55f2cdacf85052c5d477443508e49eefd2dfb5eb96768ce0c"
+  },
+  {
+    "index": 5,
+    "name": "Goofy",
+    "file": "05_Goofy.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3aab80"
+    ],
+    "sha256": "d4d6007617c441f270196db8e9f885e077f8f66dacdf24ee6ed35ab8b2112b82"
+  },
+  {
+    "index": 6,
+    "name": "Pluto",
+    "file": "06_Pluto.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3ad880"
+    ],
+    "sha256": "78c87a99bfb171c7db72620a833f26cbd438ff45b93f00626e9271889ecb2bfb"
+  },
+  {
+    "index": 7,
+    "name": "Butch",
+    "file": "07_Butch.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3a6d00"
+    ],
+    "sha256": "b2be404ec36f3a0f9e33341464a2d585fcb95de489c772b0ccdb433e492076a4"
+  },
+  {
+    "index": 8,
+    "name": "Pete",
+    "file": "08_Pete.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3b3280"
+    ],
+    "sha256": "3d0dbfae5a08d42d33ccbdedd15a4caf4426846c014c216cb6e31b0189738a21"
+  },
+  {
+    "index": 9,
+    "name": "Pete's Mansion",
+    "file": "09_Pete's_Mansion.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3a4000"
+    ],
+    "sha256": "6a9adb5965cdec214313f98e3dd8ea181546307eff748942816f2fb376d2631a"
+  },
+  {
+    "index": 10,
+    "name": "Welcome",
+    "file": "10_Welcome.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 32,
+    "graphics": [
+      "0x3a8380",
+      "0x3a9a00"
+    ],
+    "sha256": "66033b516664579a60b8984387fff2c83aefdd594c0618cbb0da5d1cf11075ea"
+  },
+  {
+    "index": 11,
+    "name": "Mickey's Garage",
+    "file": "11_Mickey's_Garage.png",
+    "loader": "e8:722f",
+    "width": 20,
+    "height": 18,
+    "graphics": [
+      "0x3b4900"
+    ],
+    "sha256": "7f9a24b1dc539d086562bb62c417ebfc21ba5f4cf70e92bd8e069509f38d9693"
+  }
+]

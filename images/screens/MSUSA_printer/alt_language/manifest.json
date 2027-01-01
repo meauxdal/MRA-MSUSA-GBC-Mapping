@@ -1,0 +1,35 @@
+[
+  {
+    "index": 58,
+    "name": "Golfk\u00fcste",
+    "file": "58_Golfkueste.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3d23d0",
+    "replaces": "Gulf Coast",
+    "sha256": "19201b6d07dee5a9d4e2c363558fb5d75f8dce0a31519d8a25a14cf1874640ed"
+  },
+  {
+    "index": 59,
+    "name": "Golfe du Mexique",
+    "file": "59_Golfe_du_Mexique.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3d3a50",
+    "replaces": "Gulf Coast",
+    "sha256": "431e7e0685d35993d12c35cff82db908ed927186634c3bbd214254d2f6b13971"
+  },
+  {
+    "index": 60,
+    "name": "Louisiane",
+    "file": "60_Louisiane.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3d50d0",
+    "replaces": "Louisiana",
+    "sha256": "43f9497bf994a6efb3020bf67b4fe8c95de4b431e04317eb0f3eb68fee5670e2"
+  }
+]

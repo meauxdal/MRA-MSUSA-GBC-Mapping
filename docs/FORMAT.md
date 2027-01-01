@@ -179,11 +179,21 @@ The raw planes contain plain placeholder squares where the state markers go. For
 
 State 0 always counts as reached, so the exports show progress 0 (only Los Angeles reached) and 19 (every state reached).
 
-## MSUSA Game Boy Printer pictures
+## Game Boy Printer pictures
+
+### Mickey's Racing Adventure
+
+The Print Shop routine at `e8:722f` uses 12 little-endian pointers at `e8:73cf`. Each nine-byte record has a tile row count at byte 0, a bank at byte 3, a little-endian address at bytes 4–5 and a continuation flag and pointer at bytes 6–8. Each row contains 20 consecutive 8×8 tiles. Picture 10 (Welcome) chains 18 rows at file offset `3a8380` and 14 at `3a9a00`. Together they form a single 160×256 print. The other 11 pictures are 160×144. The filenames in `images/screens/MRA_printer/` use the zero-based table index and descriptive labels.
+
+### Mickey's Speedway USA
+
+Of the 61 records, 35 have byte 3 set to 1. IDs 9–28 are courses (Texas precedes Nebraska), 29–34 are drivers, 35 is the group and 36 is the Driving School pass. IDs 58–60 contain Golfküste, Golfe du Mexique and Louisiane. These are linked from the corresponding course pictures and stored under `alt_language/`.
 
 Battle 1–4 use picture IDs 52–55 (decimal). The printer routine at `fe:4cef` indexes 12-byte records at `ff:490c`. Each starts with a little-endian address and a bank number. The four pictures begin at ROM offsets `3cc810`, `3cde90`, `3cf510` and `3d0b90`. Battle 3 crosses a bank boundary.
 
 Each picture is 20×18 consecutive 8×8 tiles in row order, including the label and copyright line. The routine complements all 5,760 bytes before printing. `tools/export_screens.py` renders the original two-bit values from dark to light using grayscale levels 0, 107, 165 and 239 to match the reference preview. The PNGs in `images/screens/MSUSA_printer/` retain all 160×144 pixels. The printer table does not establish which map slot belongs to each picture.
+
+MRA uses the opposite shade order to Speedway. The greys approximate a preview. The verifier repacks each PNG into two bitplanes and compares every byte with the original graphics in physical ROM order, independently of the picture table decoder.
 
 ## MRA character sprites
 
@@ -223,7 +233,7 @@ Both games use 8×16 hardware sprites for racing. A mid-frame OAM swap hides the
 | `verify_animations.py` | Compares every accumulator, frame index and upload request with the original code over each course's full cycle. | 10,762 updates; `data/animation_verification.json` |
 | `verify_animation_exports.py` | Checks every GIF frame header, duration and hash, three full-map raster phases, and the first three decoded frames at native size. Later frames are checked structurally. | 33 GIFs; `data/animation_export_verification.json` |
 | `verify_terrain.py` | Sampled comparison against the original point lookup (see [Terrain](#terrain)). | 43/43; `data/terrain_verification_*.json` |
-| `verify_screens.py` | Runs each original full-screen loader and compares the tile map (VRAM `9800`, or WRAM bank 2 for the US map, markers included), every tile the screen uses, and the palette in the `cc40` fade buffer. The US map palette is checked statically against the code at `09:6786`. | 30/30 exact; `data/screen_verification.json` |
+| `verify_screens.py` | Runs each original full-screen loader and compares the tile map (VRAM `9800`, or WRAM bank 2 for the US map, markers included), every tile the screen uses, and the palette in the `cc40` fade buffer. The US map palette is checked statically against the code at `09:6786`. | 28/28 screen checks in `data/screen_verification.json` plus 47/47 printer PNGs checked separately |
 | `verify_dig.py` | Replays a Pluto hole entry from a local save state, forces each stage index and compares the WRAM metatile grid, the faded palette buffer and hardware palettes 4-7, and every BG tile in VRAM (animated groups against their `f7` frames). | 28/28; `data/dig_verification.json` |
 | `verify_karts.py` | Checks PNG and GIF pixels, hashes, ROM palette loading, transfer requests and shadow OAM. Optional `--races` compares live OAM, OBJ colours, VRAM and the underlying reconstructed track. | 54 sheets and 54 GIFs, 1,680 headings, two live windows matched |
 | `verify_sprites.py` | Re-renders every sprite sheet and compares it with the manifest, then matches the game's live OAM, VRAM tile bytes and OBJ palettes against the ROM tables from local save states and a scripted walk. | 36 sheets, 30 GIFs and their 2x previews. Eight fade pairs and 400 walking and railway frames checked against PyBoy with scenery priority disabled, excluding overfull scanlines from pixel comparisons |

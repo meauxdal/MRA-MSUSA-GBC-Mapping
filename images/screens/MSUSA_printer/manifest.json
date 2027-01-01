@@ -1,5 +1,285 @@
 [
   {
+    "index": 9,
+    "name": "Los Angeles",
+    "file": "09_Los_Angeles.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3a2020",
+    "sha256": "c9016f9d453fe7bf054a02f31d35d6155c92d190d8b1745e79aa935369c8d2b0"
+  },
+  {
+    "index": 10,
+    "name": "Grand Canyon",
+    "file": "10_Grand_Canyon.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3a36a0",
+    "sha256": "995e22bfe1df6a61411e6f81d9c418e73c79939ec3a99f2b0ed65ff585d2eb76"
+  },
+  {
+    "index": 11,
+    "name": "Yosemite",
+    "file": "11_Yosemite.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3a4d20",
+    "sha256": "09666d000033d7d8c8b13923d29c227df1e295aa2dda5b76f0490b463b8f772f"
+  },
+  {
+    "index": 12,
+    "name": "San Francisco",
+    "file": "12_San_Francisco.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3a63a0",
+    "sha256": "7687344d2379f15cd2ef65c02d99e083a5e33adb6ab7b91a14ca8547b03f8413"
+  },
+  {
+    "index": 13,
+    "name": "Seattle",
+    "file": "13_Seattle.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3a7a20",
+    "sha256": "422841e388f0f8a65ed0694a592f467d51a478f6be9d8695b0ae28f3ace5cb6a"
+  },
+  {
+    "index": 14,
+    "name": "Montana",
+    "file": "14_Montana.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3a90a0",
+    "sha256": "4bc7564a5989dba66ffbea024d5ae0fa606cf854affa7ee5dd840e68f5ad70e7"
+  },
+  {
+    "index": 15,
+    "name": "Yellowstone",
+    "file": "15_Yellowstone.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3aa720",
+    "sha256": "95c6be2812514134a252cef1cb1334718bfb4105d9c3c764a35e4dbecab21c7e"
+  },
+  {
+    "index": 16,
+    "name": "Utah",
+    "file": "16_Utah.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3abda0",
+    "sha256": "e655bbda2a7aa51aa5da3d997efceb597702eca7e6ffc18ef9cf8b05ff88650a"
+  },
+  {
+    "index": 17,
+    "name": "Milwaukee",
+    "file": "17_Milwaukee.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3ad420",
+    "sha256": "0270f9f05980cd40f1e4e7741ed5c83b1f102ad4ba6e828d4a6971dde0ed440f"
+  },
+  {
+    "index": 18,
+    "name": "Colorado",
+    "file": "18_Colorado.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3aeaa0",
+    "sha256": "d6a902110be6e546fbb082692e06852749907bf09f47b6801aa1404bfbce6d00"
+  },
+  {
+    "index": 19,
+    "name": "Texas",
+    "file": "19_Texas.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3b0120",
+    "sha256": "3361538c147b3f40ea00d3e1d9088a741a58a5fb0cdd42c38888e11bbe7597b5"
+  },
+  {
+    "index": 20,
+    "name": "Nebraska",
+    "file": "20_Nebraska.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3b17a0",
+    "sha256": "b3f02dd4b9dfd8c3e7240d12aa5e50f8bb697b3c136ca9d02abff4311e37d726"
+  },
+  {
+    "index": 21,
+    "name": "Gulf Coast",
+    "file": "21_Gulf_Coast.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3b2e20",
+    "sha256": "ea946655481e4c7b59e4f579c8ed331b9a9fa3ae6003175ba2783b8102867458"
+  },
+  {
+    "index": 22,
+    "name": "Louisiana",
+    "file": "22_Louisiana.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3b44a0",
+    "sha256": "2e6c26a67abb7da3375d50e64918566ed60e3faf65bcfafb16394346d395d5f1"
+  },
+  {
+    "index": 23,
+    "name": "Indianapolis",
+    "file": "23_Indianapolis.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3b5b20",
+    "sha256": "c9e007cb05360135bfd3237c175523811d7daf90508b79f0e39fa664eab8341b"
+  },
+  {
+    "index": 24,
+    "name": "Boston",
+    "file": "24_Boston.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3b71a0",
+    "sha256": "a64edf9c9d9fa25844dbc252a38507e958a2418bd4655bb85e15f0780b23ea76"
+  },
+  {
+    "index": 25,
+    "name": "Smoky Mountains",
+    "file": "25_Smoky_Mountains.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3b8820",
+    "sha256": "bf0cbd18378a280aa95a130dde34175aea3078e303607dda0929ba6d7a441a60"
+  },
+  {
+    "index": 26,
+    "name": "Florida Everglades",
+    "file": "26_Florida_Everglades.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3b9ea0",
+    "sha256": "16ba6ce147b9f89f7c52b4fa4a43eb277e7c1f76e2950807f9e286dc18333ac7"
+  },
+  {
+    "index": 27,
+    "name": "Daytona Beach",
+    "file": "27_Daytona_Beach.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3bb520",
+    "sha256": "2fb93f345aacc36f4cc87564364daa57f24299b28997a9fc46fc421214af8f77"
+  },
+  {
+    "index": 28,
+    "name": "Washington D.C.",
+    "file": "28_Washington_DC.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3bcba0",
+    "sha256": "1fba7d4686f280d8d3fe3b8cf6447da31ea9006165849c429f9689ee5c042b5d"
+  },
+  {
+    "index": 29,
+    "name": "Mickey",
+    "file": "29_Mickey.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3be220",
+    "sha256": "587eb28d1b8e5a3b4ccfbcd9d09654f6a564c15615612b266f98388e3179d8b5"
+  },
+  {
+    "index": 30,
+    "name": "Donald",
+    "file": "30_Donald.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3bf8a0",
+    "sha256": "a89d8b26e0338cfdadd7f79dec6bff61dc205ecaf2056758dc888b321f97627a"
+  },
+  {
+    "index": 31,
+    "name": "Daisy",
+    "file": "31_Daisy.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3c0f20",
+    "sha256": "8878f4c31dc2c6d21f14bc82520a1fb13e84c2ed39792b4cd91e6e44cadbaeac"
+  },
+  {
+    "index": 32,
+    "name": "Minnie",
+    "file": "32_Minnie.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3c25a0",
+    "sha256": "6c722bcc6544009754003e061a847a89a554d52010a2505a9bc9da1388d79f14"
+  },
+  {
+    "index": 33,
+    "name": "Goofy",
+    "file": "33_Goofy.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3c3c20",
+    "sha256": "82a919b8247f357821d90b8649120edb19e50687da2aa7cf6d1a80c61b3138ab"
+  },
+  {
+    "index": 34,
+    "name": "Pete",
+    "file": "34_Pete.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3c52a0",
+    "sha256": "ca561c961ea50da36971bddfaa4fe542817ffc363337b4801528c04f96d69173"
+  },
+  {
+    "index": 35,
+    "name": "Group",
+    "file": "35_Group.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3c6920",
+    "sha256": "570e2ac16ada2398e4972ee5c16856019fb8838f77dda19ebf9d0c541450de46"
+  },
+  {
+    "index": 36,
+    "name": "Driving School Pass",
+    "file": "36_Driving_School_Pass.png",
+    "loader": "fe:4cef",
+    "width": 20,
+    "height": 18,
+    "graphics": "0x3c7fa0",
+    "sha256": "74239ed1c8c8e8d2c98a71d0fda757a18a8dd3921d9ddafb950e1225041ae46f"
+  },
+  {
     "index": 52,
     "name": "Battle 1",
     "file": "Battle_1.png",

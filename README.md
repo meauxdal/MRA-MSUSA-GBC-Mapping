@@ -209,6 +209,33 @@ The English game calls Magica De Spell's Caravan (manual, p. 8) **Magica De Spel
 </table>
 <!-- /table -->
 
+### Print Shop
+
+The 12 Game Boy Printer pictures appear in the game's picture table order. Welcome joins two consecutive print sections into one 160×256 image.
+
+<!-- table:mra-printer -->
+<table>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/00_Racing_Adventure_Logo.png"><img src="images/thumbs/MRA_printer/00_Racing_Adventure_Logo.png" width="160" height="144" alt="Racing Adventure Logo"></a><br>Racing Adventure Logo<br><sub><a href="images/screens/MRA_printer/00_Racing_Adventure_Logo.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/01_Mickey.png"><img src="images/thumbs/MRA_printer/01_Mickey.png" width="160" height="144" alt="Mickey"></a><br>Mickey<br><sub><a href="images/screens/MRA_printer/01_Mickey.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/02_Minnie.png"><img src="images/thumbs/MRA_printer/02_Minnie.png" width="160" height="144" alt="Minnie"></a><br>Minnie<br><sub><a href="images/screens/MRA_printer/02_Minnie.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/03_Daisy.png"><img src="images/thumbs/MRA_printer/03_Daisy.png" width="160" height="144" alt="Daisy"></a><br>Daisy<br><sub><a href="images/screens/MRA_printer/03_Daisy.png">PNG</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/04_Donald.png"><img src="images/thumbs/MRA_printer/04_Donald.png" width="160" height="144" alt="Donald"></a><br>Donald<br><sub><a href="images/screens/MRA_printer/04_Donald.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/05_Goofy.png"><img src="images/thumbs/MRA_printer/05_Goofy.png" width="160" height="144" alt="Goofy"></a><br>Goofy<br><sub><a href="images/screens/MRA_printer/05_Goofy.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/06_Pluto.png"><img src="images/thumbs/MRA_printer/06_Pluto.png" width="160" height="144" alt="Pluto"></a><br>Pluto<br><sub><a href="images/screens/MRA_printer/06_Pluto.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/07_Butch.png"><img src="images/thumbs/MRA_printer/07_Butch.png" width="160" height="144" alt="Butch"></a><br>Butch<br><sub><a href="images/screens/MRA_printer/07_Butch.png">PNG</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/08_Pete.png"><img src="images/thumbs/MRA_printer/08_Pete.png" width="160" height="144" alt="Pete"></a><br>Pete<br><sub><a href="images/screens/MRA_printer/08_Pete.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/09_Pete%27s_Mansion.png"><img src="images/thumbs/MRA_printer/09_Pete%27s_Mansion.png" width="160" height="144" alt="Pete&#x27;s Mansion"></a><br>Pete&#x27;s Mansion<br><sub><a href="images/screens/MRA_printer/09_Pete%27s_Mansion.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/10_Welcome.png"><img src="images/thumbs/MRA_printer/10_Welcome.png" width="112" height="180" alt="Welcome"></a><br>Welcome<br><sub><a href="images/screens/MRA_printer/10_Welcome.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MRA_printer/11_Mickey%27s_Garage.png"><img src="images/thumbs/MRA_printer/11_Mickey%27s_Garage.png" width="160" height="144" alt="Mickey&#x27;s Garage"></a><br>Mickey&#x27;s Garage<br><sub><a href="images/screens/MRA_printer/11_Mickey%27s_Garage.png">PNG</a></sub></td>
+</tr>
+</table>
+<!-- /table -->
+
 ### Racing cars and boats
 
 Each transparent PNG shows 32 headings in game order. The GIF turns the vehicle through those headings at 3× size. The first four car and boat pairs use the manual’s car numbering. Hovercar is the extra body at table index 8, shared by both modes. The gallery pairs each body with all five drivers and shows the three Goon colours from the sample race. Some combinations were assembled outside normal play.
@@ -476,10 +503,52 @@ Slot 23 renders with scrambled graphics. The [desert reconstruction](images/reco
 
 ### Game Boy Printer pictures
 
-These four pictures show the battle arenas. The numbers are part of the original artwork. Their order may differ from the map slots above.
+The 20 course pictures are followed by the drivers, a group picture, the Driving School pass and four battle arenas. Gulf Coast and Louisiana include links to the translated prints. The Battle numbers are part of the artwork and may differ from the map slots above.
 
 <!-- table:msusa-printer -->
 <table>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/09_Los_Angeles.png"><img src="images/thumbs/MSUSA_printer/09_Los_Angeles.png" width="160" height="144" alt="Los Angeles"></a><br>Los Angeles<br><sub><a href="images/screens/MSUSA_printer/09_Los_Angeles.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/10_Grand_Canyon.png"><img src="images/thumbs/MSUSA_printer/10_Grand_Canyon.png" width="160" height="144" alt="Grand Canyon"></a><br>Grand Canyon<br><sub><a href="images/screens/MSUSA_printer/10_Grand_Canyon.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/11_Yosemite.png"><img src="images/thumbs/MSUSA_printer/11_Yosemite.png" width="160" height="144" alt="Yosemite"></a><br>Yosemite<br><sub><a href="images/screens/MSUSA_printer/11_Yosemite.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/12_San_Francisco.png"><img src="images/thumbs/MSUSA_printer/12_San_Francisco.png" width="160" height="144" alt="San Francisco"></a><br>San Francisco<br><sub><a href="images/screens/MSUSA_printer/12_San_Francisco.png">PNG</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/13_Seattle.png"><img src="images/thumbs/MSUSA_printer/13_Seattle.png" width="160" height="144" alt="Seattle"></a><br>Seattle<br><sub><a href="images/screens/MSUSA_printer/13_Seattle.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/14_Montana.png"><img src="images/thumbs/MSUSA_printer/14_Montana.png" width="160" height="144" alt="Montana"></a><br>Montana<br><sub><a href="images/screens/MSUSA_printer/14_Montana.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/15_Yellowstone.png"><img src="images/thumbs/MSUSA_printer/15_Yellowstone.png" width="160" height="144" alt="Yellowstone"></a><br>Yellowstone<br><sub><a href="images/screens/MSUSA_printer/15_Yellowstone.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/16_Utah.png"><img src="images/thumbs/MSUSA_printer/16_Utah.png" width="160" height="144" alt="Utah"></a><br>Utah<br><sub><a href="images/screens/MSUSA_printer/16_Utah.png">PNG</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/17_Milwaukee.png"><img src="images/thumbs/MSUSA_printer/17_Milwaukee.png" width="160" height="144" alt="Milwaukee"></a><br>Milwaukee<br><sub><a href="images/screens/MSUSA_printer/17_Milwaukee.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/18_Colorado.png"><img src="images/thumbs/MSUSA_printer/18_Colorado.png" width="160" height="144" alt="Colorado"></a><br>Colorado<br><sub><a href="images/screens/MSUSA_printer/18_Colorado.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/19_Texas.png"><img src="images/thumbs/MSUSA_printer/19_Texas.png" width="160" height="144" alt="Texas"></a><br>Texas<br><sub><a href="images/screens/MSUSA_printer/19_Texas.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/20_Nebraska.png"><img src="images/thumbs/MSUSA_printer/20_Nebraska.png" width="160" height="144" alt="Nebraska"></a><br>Nebraska<br><sub><a href="images/screens/MSUSA_printer/20_Nebraska.png">PNG</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/21_Gulf_Coast.png"><img src="images/thumbs/MSUSA_printer/21_Gulf_Coast.png" width="160" height="144" alt="Gulf Coast"></a><br>Gulf Coast<br><sub><a href="images/screens/MSUSA_printer/21_Gulf_Coast.png">PNG</a> · <a href="images/screens/MSUSA_printer/alt_language/58_Golfkueste.png">Golfküste</a> · <a href="images/screens/MSUSA_printer/alt_language/59_Golfe_du_Mexique.png">Golfe du Mexique</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/22_Louisiana.png"><img src="images/thumbs/MSUSA_printer/22_Louisiana.png" width="160" height="144" alt="Louisiana"></a><br>Louisiana<br><sub><a href="images/screens/MSUSA_printer/22_Louisiana.png">PNG</a> · <a href="images/screens/MSUSA_printer/alt_language/60_Louisiane.png">Louisiane</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/23_Indianapolis.png"><img src="images/thumbs/MSUSA_printer/23_Indianapolis.png" width="160" height="144" alt="Indianapolis"></a><br>Indianapolis<br><sub><a href="images/screens/MSUSA_printer/23_Indianapolis.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/24_Boston.png"><img src="images/thumbs/MSUSA_printer/24_Boston.png" width="160" height="144" alt="Boston"></a><br>Boston<br><sub><a href="images/screens/MSUSA_printer/24_Boston.png">PNG</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/25_Smoky_Mountains.png"><img src="images/thumbs/MSUSA_printer/25_Smoky_Mountains.png" width="160" height="144" alt="Smoky Mountains"></a><br>Smoky Mountains<br><sub><a href="images/screens/MSUSA_printer/25_Smoky_Mountains.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/26_Florida_Everglades.png"><img src="images/thumbs/MSUSA_printer/26_Florida_Everglades.png" width="160" height="144" alt="Florida Everglades"></a><br>Florida Everglades<br><sub><a href="images/screens/MSUSA_printer/26_Florida_Everglades.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/27_Daytona_Beach.png"><img src="images/thumbs/MSUSA_printer/27_Daytona_Beach.png" width="160" height="144" alt="Daytona Beach"></a><br>Daytona Beach<br><sub><a href="images/screens/MSUSA_printer/27_Daytona_Beach.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/28_Washington_DC.png"><img src="images/thumbs/MSUSA_printer/28_Washington_DC.png" width="160" height="144" alt="Washington D.C."></a><br>Washington D.C.<br><sub><a href="images/screens/MSUSA_printer/28_Washington_DC.png">PNG</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/29_Mickey.png"><img src="images/thumbs/MSUSA_printer/29_Mickey.png" width="160" height="144" alt="Mickey"></a><br>Mickey<br><sub><a href="images/screens/MSUSA_printer/29_Mickey.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/30_Donald.png"><img src="images/thumbs/MSUSA_printer/30_Donald.png" width="160" height="144" alt="Donald"></a><br>Donald<br><sub><a href="images/screens/MSUSA_printer/30_Donald.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/31_Daisy.png"><img src="images/thumbs/MSUSA_printer/31_Daisy.png" width="160" height="144" alt="Daisy"></a><br>Daisy<br><sub><a href="images/screens/MSUSA_printer/31_Daisy.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/32_Minnie.png"><img src="images/thumbs/MSUSA_printer/32_Minnie.png" width="160" height="144" alt="Minnie"></a><br>Minnie<br><sub><a href="images/screens/MSUSA_printer/32_Minnie.png">PNG</a></sub></td>
+</tr>
+<tr>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/33_Goofy.png"><img src="images/thumbs/MSUSA_printer/33_Goofy.png" width="160" height="144" alt="Goofy"></a><br>Goofy<br><sub><a href="images/screens/MSUSA_printer/33_Goofy.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/34_Pete.png"><img src="images/thumbs/MSUSA_printer/34_Pete.png" width="160" height="144" alt="Pete"></a><br>Pete<br><sub><a href="images/screens/MSUSA_printer/34_Pete.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/35_Group.png"><img src="images/thumbs/MSUSA_printer/35_Group.png" width="160" height="144" alt="Group"></a><br>Group<br><sub><a href="images/screens/MSUSA_printer/35_Group.png">PNG</a></sub></td>
+<td align="center" valign="top"><a href="images/screens/MSUSA_printer/36_Driving_School_Pass.png"><img src="images/thumbs/MSUSA_printer/36_Driving_School_Pass.png" width="160" height="144" alt="Driving School Pass"></a><br>Driving School Pass<br><sub><a href="images/screens/MSUSA_printer/36_Driving_School_Pass.png">PNG</a></sub></td>
+</tr>
 <tr>
 <td align="center" valign="top"><a href="images/screens/MSUSA_printer/Battle_1.png"><img src="images/thumbs/MSUSA_printer/Battle_1.png" width="160" height="144" alt="Battle 1"></a><br>Battle 1<br><sub><a href="images/screens/MSUSA_printer/Battle_1.png">PNG</a></sub></td>
 <td align="center" valign="top"><a href="images/screens/MSUSA_printer/Battle_2.png"><img src="images/thumbs/MSUSA_printer/Battle_2.png" width="160" height="144" alt="Battle 2"></a><br>Battle 2<br><sub><a href="images/screens/MSUSA_printer/Battle_2.png">PNG</a></sub></td>
