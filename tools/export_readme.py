@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 from urllib.parse import quote
 from PIL import Image
+from export_sprites import gif as save_gif
 from maps import ROOT
 
 IMG = ROOT/"images"
@@ -134,23 +135,39 @@ def dig():
     return cells
 
 
+def sheet_preview(sheet, set_name, width, height, columns, count, start=0):
+    """Keep the static thumbnail and render moving previews at 2x pixel size."""
+    dst = THUMBS/set_name/sheet.name
+    dst.parent.mkdir(parents=True, exist_ok=True)
+    frames = []
+    with Image.open(sheet) as image:
+        for i in range(count):
+            row, col = divmod((start+i) % count, columns)
+            x, y = col*width, row*height
+            frame = image.crop((x, y, x+width, y+height))
+            frames.append(frame.resize((width*2, height*2), Image.NEAREST))
+    frames[0].save(dst, optimize=True)
+    if count > 1:
+        dst = dst.with_suffix(".gif")
+        save_gif(frames, dst)
+    return dst
+
+
 def sprites():
-    """Character sprite sheets; the thumbnail is the first frame at 2x."""
+    """Play only sheets identified as animations in the manifest."""
     folder = IMG/"sprites"/"MRA"
     cells = []
     for e in manifest(folder):
         sheet = folder/e["file"]
-        dst = THUMBS/"MRA_sprites"/sheet.name
-        dst.parent.mkdir(parents=True, exist_ok=True)
-        frame = Image.open(sheet).crop((0, 0, e["cell_width"], e["cell_height"]))
-        frame = frame.resize((frame.width*2, frame.height*2), Image.NEAREST)
-        frame.save(dst, optimize=True)
+        w, h = e["cell_width"], e["cell_height"]
+        count = len(e["frames"]) if "gif" in e else 1
+        dst = sheet_preview(sheet, "MRA_sprites", w, h, e["columns"], count)
         links = [("PNG", sheet)]
         if "gif" in e:
             links.append(("GIF", folder/e["gif"]))
         files = " · ".join(link(p, text) for text, p in links)
         img = (f'<img src="{quote(dst.relative_to(ROOT).as_posix())}" '
-               f'width="{frame.width}" height="{frame.height}" '
+               f'width="{w*2}" height="{h*2}" '
                f'alt="{html.escape(e["name"])}">')
         cells.append(f'<td align="center" valign="top">{link(sheet, img)}<br>'
                      f'{html.escape(e["name"])}<br><sub>{files}</sub></td>')
@@ -170,17 +187,13 @@ def karts(game):
             if game == "MRA":
                 label += " · " + (vehicle if vehicle == "V8" else f"{vehicle[:-1]} {vehicle[-1]}")
         sheet = folder/(stem+".png")
-        dst = THUMBS/(game+"_karts")/sheet.name
-        dst.parent.mkdir(parents=True, exist_ok=True)
         size = data["cell"]
-        with Image.open(sheet) as image:
-            # Heading zero faces away. Half a turn faces the viewer.
-            row, col = divmod(len(entry["records"])//2, data["columns"])
-            x, y = col*size, row*size
-            frame = image.crop((x, y, x+size, y+size))
-            frame.resize((96, 96), Image.NEAREST).save(dst, optimize=True)
+        count = len(entry["records"])
+        # Heading zero faces away. Start half a turn later, facing the viewer.
+        dst = sheet_preview(sheet, game+"_karts", size, size, data["columns"],
+                            count, start=count//2)
         img = (f'<img src="{dst.relative_to(ROOT).as_posix()}" '
-               f'width="96" height="96" alt="{label}">')
+               f'width="{size*2}" height="{size*2}" alt="{label}">')
         files = link(sheet, "PNG")+" · "+link(folder/(stem+".gif"), "GIF")
         cells.append(f'<td align="center" valign="top">{link(sheet, img)}<br>'
                      f'{label}<br><sub>{files}</sub></td>')
