@@ -115,7 +115,18 @@ def screens(group):
     cells = []
     alt = folder/"alt_language"
     alts = manifest(alt) if (alt/"manifest.json").exists() else []
-    for e in manifest(folder):
+    entries = manifest(folder)
+    if group == "MRA_cutscenes":
+        # Show the opening in playback order, then keep the remaining file order.
+        opening = (
+            "Title Screen", "Pete's Mansion", "Mansion Door", "Pete Using Spyglass",
+            "Opening Hills", "Mansion Window", "Opening Group", "Pete's Gang",
+            "Pete's Gang Driving", "Pete's Dust", "Wrecked Parade",
+            "Pluto and Mickey", "Pete's Note", "Mickey Oh No",
+        )
+        rank = {name: i for i, name in enumerate(opening)}
+        entries.sort(key=lambda e: rank.get(e["name"], len(opening)))
+    for e in entries:
         links = [("PNG", folder/e["file"])]
         clean = folder/"no_caption"/e["file"]
         if clean.exists():
@@ -169,7 +180,7 @@ def sprites():
     )
     group = {e["name"]: e for e in entries if e["name"] in order}
     entries = [e for e in entries if e["name"] not in group]
-    first_item = next(i for i, e in enumerate(entries) if e["name"] == "Nuts")
+    first_item = next(i for i, e in enumerate(entries) if e["name"] == "Nut")
     entries[first_item:first_item] = [group[name] for name in order]
     for e in entries:
         sheet = folder/e["file"]

@@ -6213,8 +6213,8 @@
   },
   {
     "index": 32,
-    "name": "Nuts",
-    "file": "32_Nuts.png",
+    "name": "Nut",
+    "file": "32_Nut.png",
     "identification": "Acorn traded with Chip and Dale",
     "cell_width": 16,
     "cell_height": 17,
@@ -6350,7 +6350,7 @@
         "also_at": []
       }
     ],
-    "gif": "32_Nuts.gif",
+    "gif": "32_Nut.gif",
     "sha256": "a6e59a5112a8786b10bff964e6b6326be238b9ddac00863aea98a1bc432ec109"
   },
   {

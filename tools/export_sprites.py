@@ -84,7 +84,7 @@ SHEETS = [
     ("Pluto_Stills", "Six separate single-frame images of Pluto in front, side and back views",
      [(0x70, 0x7b00), (0x71, 0x7200), (0x71, 0x7500),
       (0x71, 0x7800), (0x71, 0x7b00), (0x72, 0x7200)]),
-    ("Nuts", "Acorn traded with Chip and Dale", [(0x6c, 0x7100)]),
+    ("Nut", "Acorn traded with Chip and Dale", [(0x6c, 0x7100)]),
     ("Railroad_Penny", "Railroad Penny for train tickets", [(0x6c, 0x7600)]),
     ("Railroad_Penny_Outline", "Railroad Penny outline", [(0x6c, 0x7b00)]),
     ("Disney_Dollar", "Disney Dollar banknote", [(0x6d, 0x4000)]),
